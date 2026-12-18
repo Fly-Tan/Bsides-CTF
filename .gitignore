@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+flag.txt
+out.txt
+*.o
+chall
+*.bin
+.DS_Store

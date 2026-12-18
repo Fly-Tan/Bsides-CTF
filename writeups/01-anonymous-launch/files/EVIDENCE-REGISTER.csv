@@ -1,0 +1,8 @@
+evidence_id,source,collection_method,relative_path,size_bytes,sha256
+EV-01,Data-platform TAP,Passive packet capture,evidence/data-platform-tap/segment-20261217.pcapng,7395560,b389a9c7d96193fff1970f01a0cd9434fcc12c2c2b669013cef5fdd7c7a475e6
+EV-02,Edge proxy,Access-log export,evidence/edge-proxy/access.jsonl,182933,2937ef58722b325a3e4add8c4736794d0a710bdd40920d833b9809d312eef33d
+EV-03,Cadence,Run-event excerpt for incident window,evidence/cadence/run-events.jsonl,24110,10238502961447058078ec21d6502e751de6f256e197a35df6e45b64b22c10a3
+EV-04,Lakespan,Service-log export,evidence/lakespan/service.log,112518,9220a9f76c976219a4f94a78bc9eab32781d27532d56814001799769c784a2e0
+EV-05,Run worker 02,Block image of state volume after recycle,evidence/runworker-02/cadence-worker-state.img,67108864,322bc1872712981cde2f1454444098d61c54b1c20cdcc66b6ff406074190c36d
+EV-06,Network engineering,Egress allowlist export,evidence/network/egress-allowlist.csv,494,decb149ba6a8d945752fa69aeed40b2e0212b378b1c12ac87fbd2c0232f3c80a
+EV-07,Platform operations,Key inventory metadata export,evidence/platform-operations/key-inventory.csv,2170,7583ce8e5389d6aed95ceede3562ac631aa0f4bce91c3572dd29bfc47a353fe9

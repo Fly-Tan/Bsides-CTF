@@ -1,0 +1,5 @@
+destination,port,purpose,owner,approved_sources,change_ref
+repo.stablepkg.test,443,Package mirror for job dependencies,Platform Engineering,data platform (10.84.12.0/24),CHG-1207
+ingest.metricloom.test,443,Metrics and telemetry SaaS,Observability,etl runner (10.84.12.45),CHG-1311
+hooks.relaydesk.test,443,Run-notification webhooks,Data Platform,cadence (10.84.12.20),CHG-1342
+*.assets-cdn.test,443,Static assets CDN (job wheels),Platform Engineering,run workers (10.84.12.40-41),CHG-1188
