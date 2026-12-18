@@ -1,6 +1,6 @@
 # Bsides CTF - Solved Writeups
 
-This repository contains beginner-friendly writeups for the Bsides CTF challenges that were solved during the session.
+Beginner-friendly writeups for the challenges solved during the BSides Algiers 2026 session.
 
 Each writeup explains:
 
@@ -10,40 +10,79 @@ Each writeup explains:
 - why each step works, in plain language
 - the final flag
 
-A general repeatable solve process is in [WORKFLOW.md](WORKFLOW.md).
+A repeatable reverse-engineering process is in [WORKFLOW.md](WORKFLOW.md).
 
 ## Solved challenges
 
-| # | Challenge | Category | Points | Flag | Main trick |
-|---|-----------|----------|--------|------|------------|
-| 1 | LastMission | reversing / warmup | 50 | `shellmates{th3_l4st_fr4m3_n3v3r_l13s}` | UPX-packed binary, action state machine, AES-GCM key from action sequence |
-| 2 | CodeCracker | reversing / warmup | 50 | `shellmates{w3lc0m3_t0_th3_cr3w_r00k13}` | Electron `app.asar`, XOR flag with a repeating 3-digit code |
-| 3 | TrickyTricks | reversing | 500 | `shellmates{4n07h3r_7r1ck_up_my_sl33v3}` | Encrypted `.tricky` section, anti-debugging, RC4 key from the OS name |
-| 4 | Edge_echo | reverse engineering / malware analysis | - | `shellmates{3dg3_3ch03s_p0st_1337}` | Windows PE, hidden encrypted blob, RC4-style decryption |
+| # | Challenge | Category | Points | Flag | Writeup |
+|---|-----------|----------|--------|------|---------|
+| 1 | LastMission | reversing / warmup | 50 | `shellmates{th3_l4st_fr4m3_n3v3r_l13s}` | [writeups/01-LastMission.md](writeups/01-LastMission.md) |
+| 2 | CodeCracker | reversing / warmup | 50 | `shellmates{w3lc0m3_t0_th3_cr3w_r00k13}` | [writeups/02-CodeCracker.md](writeups/02-CodeCracker.md) |
+| 3 | TrickyTricks | reversing | 500 | `shellmates{4n07h3r_7r1ck_up_my_sl33v3}` | [writeups/03-TrickyTricks.md](writeups/03-TrickyTricks.md) |
+| 4 | Edge_echo | reverse engineering / malware analysis | - | `shellmates{3dg3_3ch03s_p0st_1337}` | [writeups/Edge_echo.md](writeups/Edge_echo.md) |
+| 5 | The Casbah Wraith | blockchain / Solidity | - | Revealed by the CTF platform after solve | [writeups/The_Casbah_Wraith.md](writeups/The_Casbah_Wraith.md) |
 
 `Dead Air` (network steganography) was analyzed but not solved, so it is not presented as a solved writeup.
 
-## Writeups
+## Repository layout
 
-- [01 - LastMission](writeups/01-LastMission.md)
-- [02 - CodeCracker](writeups/02-CodeCracker.md)
-- [03 - TrickyTricks](writeups/03-TrickyTricks.md)
-- [Edge_echo](writeups/Edge_echo.md)
+```text
+writeups/
+├── 01-LastMission.md
+├── 02-CodeCracker.md
+├── 03-TrickyTricks.md
+├── Edge_echo.md
+└── The_Casbah_Wraith.md
+challenges/
+└── the-casbah-wraith/
+    ├── Setup.sol
+    ├── CasbahCrypt.sol
+    └── Exploit.sol
+scripts/
+└── edge_echo/
+    ├── decode.py
+    ├── decrypt.py
+    └── rc4.py
+WORKFLOW.md
+```
 
-## Scripts
+## Main tricks
 
-- [scripts/edge_echo/](scripts/edge_echo/) - small Python scripts used to decode and decrypt the Edge_echo sample
+- **LastMission:** UPX-packed ELF, action state machine, AES-GCM key from the action sequence.
+- **CodeCracker:** Electron `app.asar`, XOR flag with a repeating 3-digit code.
+- **TrickyTricks:** encrypted `.tricky` section, anti-debugging, RC4 key from the OS name.
+- **Edge_echo:** Windows PE, hidden encrypted blob, RC4-style decryption.
+- **The Casbah Wraith:** read `isSolved()` first, find a logic/access-control bug, deploy an exploit contract.
 
-## Files referenced
+## General workflow: reverse engineering
 
-The original challenge files were provided by the CTF and are not stored in this repository. Their names, sizes, and where they appeared are listed inside each writeup. Recovered/decrypted outputs are described there as well.
+1. Identify the file type from magic bytes (`MZ` = Windows PE, `7f 45 4c 46` = Linux ELF).
+2. Look at imports or symbols to learn what the program can do.
+3. Find hidden data in unusual sections or encoded strings.
+4. Decrypt the blob with the key or algorithm suggested by the code.
+5. Understand the payload and follow the data flow.
+6. Extract the secret and verify the flag format.
 
-## Tools used
+See [WORKFLOW.md](WORKFLOW.md) for the full checklist used here.
 
-- 7-Zip 26.03 (extracting AppImage SquashFS and inspecting archives)
-- UPX 5.3.1 (unpacking the UPX-compressed ELF)
-- GNU `objdump`, `readelf`, `nm`, `strings`
-- Python 3.13 with `cryptography` and `hashlib`
-- Windows + Git Bash; no Linux VM was required for static analysis
+## General workflow: blockchain challenges
 
-Every writeup uses simple analogies so a beginner can follow along.
+1. Read `Setup.sol` first - `isSolved()` tells you the real goal.
+2. Map the contract state and storage layout.
+3. Identify access-control checks and find a legal way to satisfy them.
+4. Look for compiler or logic bugs in state-changing functions.
+5. Deploy a small exploit contract from the player address.
+6. Call the exploit, verify `isSolved() == true`, then claim the flag on the platform.
+
+## Security note
+
+Never commit real credentials:
+
+- RPC URLs containing instance tokens
+- Private keys or mnemonics
+- GitHub personal access tokens
+- Session cookies
+
+Use placeholders such as `<RPC_URL>`, `<PRIVATE_KEY>`, and `<SETUP_ADDRESS>` in writeups, exactly as done in the blockchain writeup.
+
+Each writeup uses simple analogies so a beginner can follow along.
