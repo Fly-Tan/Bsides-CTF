@@ -31,9 +31,18 @@ A repeatable process is in [WORKFLOW.md](WORKFLOW.md).
 ├── crypto/
 │   └── challenges/
 │       ├── camel/                 (same layout)
-│       └── gauloises/             (same layout)
+│       ├── gauloises/             (same layout)
+│       ├── rains-of-castamere/
+│       ├── baby-ecc/
+│       ├── four-of-a-kind/
+│       └── zucker/
 ├── pwn/
-│   └── challenges/64towhat/       (same layout)
+│   └── challenges/
+│       ├── 64towhat/              (same layout)
+│       ├── babyret2win/
+│       ├── babyheap/
+│       ├── babybof/
+│       └── fauxpassport/
 ├── web/
 │   └── challenges/
 │       ├── pickle-forge/          (same layout)
@@ -43,7 +52,12 @@ A repeatable process is in [WORKFLOW.md](WORKFLOW.md).
 │       ├── lastmission/
 │       ├── codecracker/
 │       ├── trickytricks/
-│       └── edge-echo/
+│       ├── edge-echo/
+│       ├── theescape/
+│       └── space-miner/
+├── ml/
+│   └── challenges/
+│       └── patchwork/
 ├── network/
 │   └── challenges/
 │       └── dead-air/              # UNSOLVED: analysis + note about missing files
@@ -51,6 +65,7 @@ A repeatable process is in [WORKFLOW.md](WORKFLOW.md).
     └── challenges/
         └── the-casbah-wraith/
 ```
+
 
 Every challenge folder contains:
 
@@ -78,14 +93,26 @@ Every challenge folder contains:
 | 9 | Reverse | [Edge_echo](reverse/challenges/edge-echo/) | 500 | Solved | `shellmates{3dg3_3ch03s_p0st_1337}` |
 | 10 | Blockchain | [The Casbah Wraith](blockchain/challenges/the-casbah-wraith/) | 500 | Solved | Revealed by the CTF platform after solve |
 | 11 | Crypto | [Gauloises](crypto/challenges/gauloises/) | 50 | Solved | `shellmates{4f02cb4cdb34fdd82694cc260a153fcc}` |
-| 12 | Network | [Dead Air](network/challenges/dead-air/) | — | **Unsolved** (analyzed) | — |
+| 12 | Crypto | [The Rains of Castamere](crypto/challenges/rains-of-castamere/) | — | Solved | `shellmates{dcd4eac106f7ec1c93aebae019fe8068}` |
+| 13 | Crypto | [Baby ECC](crypto/challenges/baby-ecc/) | — | Solved | `shellmates{h4D_a_n1C3_W4RMuP?}` |
+| 14 | Crypto | [Four Of A Kind](crypto/challenges/four-of-a-kind/) | — | Solved | `shellmates{th3_4byss_g4z3s_b4ck}` |
+| 15 | Crypto | [Zucker](crypto/challenges/zucker/) | — | Solved | `shellmates{h1dd3n_h4rm0ny_b34ts_th3_0bv10us}` |
+| 16 | Pwn | [BabyRet2Win](pwn/challenges/babyret2win/) | — | Solved | `shellmates{r3turn_t0_s3nd3r_r3turn_t0_w1n}` |
+| 17 | Pwn | [BabyHeap](pwn/challenges/babyheap/) | — | Solved | `shellmates{h34p_chunks_l1v3_n3xt_d00r_t00}` |
+| 18 | Pwn | [BabyBof](pwn/challenges/babybof/) | — | Solved | `shellmates{st4ck_n31ghb0urs_c4n_b3_n01sy}` |
+| 19 | Pwn | [FauxPassport](pwn/challenges/fauxpassport/) | — | Solved | `shellmates{0ff_by_0n3_s1gn4tur3_f0rg3d_th3_st4mp}` |
+| 20 | Reverse | [TheEscape](reverse/challenges/theescape/) | — | Solved | `shellmates{n0_r04dbl0ck_st0ps_th3_cr3w}` |
+| 21 | Reverse | [Space Miner](reverse/challenges/space-miner/) | — | Solved | `shellmates{m1n3_1000_1s_just_4_sugg3st10n}` |
+| 22 | ML / Privacy | [Patchwork](ml/challenges/patchwork/) | — | Solved | `shellmates{gr4d13nts_n3v3r_f0rg3t}` |
+| 23 | Network | [Dead Air](network/challenges/dead-air/) | — | **Unsolved** (analyzed) | — |
 
 For unsolved challenges we still commit every source file we have:
 
-- **Elden Lord: Messmer** — complete runnable source in `files/` plus `ANALYSIS.md`.
-- **Dead Air** — analyzed but not solved; the original files were not preserved,
-  so the folder contains `DESCRIPTION.md`, `ANALYSIS.md` and a note in `files/`
-  explaining what is missing. If you have the original files, please add them.
+- **Elden Lord: Messmer** (web/SSTI) — complete runnable source in `files/` plus `ANALYSIS.md`.
+- **Dead Air** (network steganography) — analyzed but not solved; the original
+  files were not preserved, so the folder contains `DESCRIPTION.md`,
+  `ANALYSIS.md` and a note in `files/` explaining what is missing.
+  If you have the original files, please add them.
 
 ---
 
@@ -100,10 +127,16 @@ For unsolved challenges we still commit every source file we have:
 - Spot `x_i = a·b_i + small_i` → Approximate Common Divisor.
 - Build the ACD lattice and run LLL (`fpylll`) to recover the secret.
 - Recover RSA primes from mixed 32-bit chunk leaks by solving bit by bit with carries (Gauloises).
+- ECDSA nonce reuse → solve two linear equations for the private key (Baby ECC).
+- Birthday / meet-in-the-middle on truncated hashes that XOR to zero (Four Of A Kind).
+- Coppersmith small-root attack for small padding with `e = 3` (Zucker).
 
 ### Pwn
 - Read the seccomp filter exactly; find the ABI or syscall number it forgot.
 - Bypass with 32-bit `int 0x80` syscalls (`open` + `sendfile`).
+- Stack overflow → overwrite the saved return address with `win()`.
+- Heap overflow into a neighbouring chunk / adjacent struct field.
+- Fastbin dup (double-free) + off-by-one to forge an overlapping chunk.
 
 ### Web
 - Decode Flask session cookies; look for reused secrets.
@@ -112,6 +145,12 @@ For unsolved challenges we still commit every source file we have:
 ### Reverse
 - Identify magic bytes (ELF / PE / AppImage), unpack (UPX / asar),
   find hidden sections, decrypt blobs with keys derived from the program's own logic.
+- Rebuild an AES-GCM key from fixed values found in source instead of playing the game.
+- `strings` a stripped binary to find a hidden HTTP API, then call it directly.
+
+### ML / Privacy
+- Deep Leakage from Gradients (iDLG): reconstruct private training images
+  from the gradients alone, then assemble the pieces.
 
 ### Blockchain
 - Read `Setup.sol` first; `isSolved()` is the real goal.
