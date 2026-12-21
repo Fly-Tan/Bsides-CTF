@@ -3,3 +3,9 @@ services:
     build: .
     ports:
       - "11405:11405"
+    environment:
+      # The intended fastbin-dup exploit frees the same chunk twice. glibc 2.27
+      # routes those frees to tcache first, which aborts with
+      # "free(): double free detected in tcache 2". Disabling tcache sends the
+      # frees to the fastbin, where the classic dup + off-by-one forgery works.
+      GLIBC_TUNABLES: "glibc.malloc.tcache_count=0"

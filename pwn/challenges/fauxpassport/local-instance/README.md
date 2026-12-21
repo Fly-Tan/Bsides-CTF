@@ -14,14 +14,22 @@ python3 local_solve.py
 ```
 Expected flag: `shellmates{local_test_fauxpassport_flag}`.
 
-## Note on the hardcoded address
-The base image is Ubuntu 18.04 (glibc 2.27) on purpose. Modern glibc (2.29+)
-detects the fastbin/tcache double-free immediately and the exploit fails with
-`free(): double free detected in tcache 2`.
+## Note on the heap setup
+The base image is Ubuntu 18.04 (glibc 2.27) on purpose. Even glibc 2.27 routes
+small frees through tcache first and aborts a double-free with
+`free(): double free detected in tcache 2`. `docker-compose.yml` therefore sets
 
-The original solve script uses `FAKE_CHUNK = 0x602120`, the address of the
-global `passport` struct in the provider's non-PIE binary. Recompile the local
-binary with `-no-pie` and check the address with:
+```yaml
+GLIBC_TUNABLES: "glibc.malloc.tcache_count=0"
+```
+
+which disables tcache so the frees land in the fastbin, where the classic
+double-free + off-by-one forgery works. This tunable is supported by the glibc
+2.27 in the image.
+
+The solve script uses `FAKE_CHUNK = 0x602120`, the address of the global
+`passport` struct in the non-PIE binary. That address comes from the pinned
+compile flags (`-no-pie`) and Ubuntu 18.04 toolchain; verify with:
 
 ```bash
 nm challenge | grep passport
