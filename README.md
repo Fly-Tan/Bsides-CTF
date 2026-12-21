@@ -29,7 +29,9 @@ A repeatable process is in [WORKFLOW.md](WORKFLOW.md).
 │           ├── files/             # files provided by the challenge
 │           └── solution/          # scripts written during the solve
 ├── crypto/
-│   └── challenges/camel/          (same layout)
+│   └── challenges/
+│       ├── camel/                 (same layout)
+│       └── gauloises/             (same layout)
 ├── pwn/
 │   └── challenges/64towhat/       (same layout)
 ├── web/
@@ -72,6 +74,7 @@ Every challenge folder contains:
 | 8 | Reverse | [TrickyTricks](reverse/challenges/trickytricks/) | 500 | Solved | `shellmates{4n07h3r_7r1ck_up_my_sl33v3}` |
 | 9 | Reverse | [Edge_echo](reverse/challenges/edge-echo/) | 500 | Solved | `shellmates{3dg3_3ch03s_p0st_1337}` |
 | 10 | Blockchain | [The Casbah Wraith](blockchain/challenges/the-casbah-wraith/) | 500 | Solved | Revealed by the CTF platform after solve |
+| 11 | Crypto | [Gauloises](crypto/challenges/gauloises/) | 50 | Solved | `shellmates{4f02cb4cdb34fdd82694cc260a153fcc}` |
 
 `Dead Air` (network steganography) was analyzed but not solved, so it is not
 included as a solved writeup.
@@ -88,6 +91,7 @@ included as a solved writeup.
 ### Crypto
 - Spot `x_i = a·b_i + small_i` → Approximate Common Divisor.
 - Build the ACD lattice and run LLL (`fpylll`) to recover the secret.
+- Recover RSA primes from mixed 32-bit chunk leaks by solving bit by bit with carries (Gauloises).
 
 ### Pwn
 - Read the seccomp filter exactly; find the ABI or syscall number it forgot.

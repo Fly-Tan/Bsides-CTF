@@ -1,0 +1,6 @@
+services:
+  chall:
+    build: .
+    ports:
+      - "1732:1732"
+    restart: unless-stopped
