@@ -1,92 +1,111 @@
-# Bsides CTF - Solved Writeups
+# BSides CTF — Solved Writeups
 
 Beginner-friendly writeups for challenges solved across BSides CTF sessions
-(BSides Algiers 2026 reversing/blockchain, and the BSides Shellmates CTF
-forensics / crypto / pwn / web challenges).
+(BSides Algiers 2026 by Shellmates Club).
 
 Each writeup explains:
 
-- what the challenge asks for
-- which files are involved
-- the full step-by-step solve
-- why each step works, in plain language
-- the final flag
+- what the challenge asks for,
+- which files are provided,
+- the full step-by-step solve,
+- why each step works in plain language,
+- and the final flag.
 
-A repeatable reverse-engineering process is in [WORKFLOW.md](WORKFLOW.md).
+A repeatable process is in [WORKFLOW.md](WORKFLOW.md).
 
-## Solved challenges
+---
 
-| # | Challenge | Category | Points | Flag | Writeup |
-|---|-----------|----------|--------|------|---------|
-| 1 | LastMission | reversing / warmup | 50 | `shellmates{th3_l4st_fr4m3_n3v3r_l13s}` | [writeups/01-LastMission.md](writeups/01-LastMission.md) |
-| 2 | CodeCracker | reversing / warmup | 50 | `shellmates{w3lc0m3_t0_th3_cr3w_r00k13}` | [writeups/02-CodeCracker.md](writeups/02-CodeCracker.md) |
-| 3 | TrickyTricks | reversing | 500 | `shellmates{4n07h3r_7r1ck_up_my_sl33v3}` | [writeups/03-TrickyTricks.md](writeups/03-TrickyTricks.md) |
-| 4 | Edge_echo | reverse engineering / malware analysis | - | `shellmates{3dg3_3ch03s_p0st_1337}` | [writeups/Edge_echo.md](writeups/Edge_echo.md) |
-| 5 | The Casbah Wraith | blockchain / Solidity | - | Revealed by the CTF platform after solve | [writeups/The_Casbah_Wraith.md](writeups/The_Casbah_Wraith.md) |
-| 6 | anonymous launch | forensics / TLS | 500 | `shellmates{s3://ec3-stage-6ae736f7/keytable-974347_...}` | [writeups/01-anonymous-launch/](writeups/01-anonymous-launch/) |
-| 7 | Camel | crypto (lattices) | 475 | `shellmates{b4by_LLL_3ich_ya_galil}` | [writeups/02-camel/](writeups/02-camel/) |
-| 8 | 64ToWhat | pwn / shellcode | 500 | `shellmates{r3tf_t0_0x23_0ld_sch00l_sysc4lls}` | [writeups/03-64towhat/](writeups/03-64towhat/) |
-| 9 | Pickle Forge | web / deserialization | 500 | `shellmates{p1ckl3_f0rg3d_s3ss10n_rc3}` | [writeups/04-pickle-forge/](writeups/04-pickle-forge/) |
+## Folder structure
 
-`Dead Air` (network steganography) was analyzed but not solved, so it is not presented as a solved writeup.
-
-## Repository layout
-
-```text
-writeups/
-├── 01-LastMission.md
-├── 02-CodeCracker.md
-├── 03-TrickyTricks.md
-├── Edge_echo.md
-├── The_Casbah_Wraith.md
-├── 01-anonymous-launch/      # forensics / TLS
-├── 02-camel/                 # crypto / LLL lattice
-├── 03-64towhat/              # pwn / seccomp bypass
-└── 04-pickle-forge/          # web / pickle RCE
-challenges/
-└── the-casbah-wraith/
-    ├── Setup.sol
-    ├── CasbahCrypt.sol
-    └── Exploit.sol
-scripts/
-└── edge_echo/
-    ├── decode.py
-    ├── decrypt.py
-    └── rc4.py
-WORKFLOW.md
+```
+.
+├── README.md                  # this file
+├── WORKFLOW.md                # general "how to solve any CTF" guide
+├── forensics/
+│   └── challenges/
+│       └── anonymous-launch/
+│           ├── DESCRIPTION.md     # the challenge description
+│           ├── WRITEUP.md         # full step-by-step solution
+│           ├── files/             # files provided by the challenge
+│           └── solution/          # scripts written during the solve
+├── crypto/
+│   └── challenges/camel/          (same layout)
+├── pwn/
+│   └── challenges/64towhat/       (same layout)
+├── web/
+│   └── challenges/
+│       ├── pickle-forge/          (same layout)
+│       └── elden-lord-messmer/    # UNSOLVED: files + ANALYSIS.md only
+├── reverse/
+│   └── challenges/
+│       ├── lastmission/
+│       ├── codecracker/
+│       ├── trickytricks/
+│       └── edge-echo/
+└── blockchain/
+    └── challenges/
+        └── the-casbah-wraith/
 ```
 
-## Main tricks
+Every challenge folder contains:
 
-- **LastMission:** UPX-packed ELF, action state machine, AES-GCM key from the action sequence.
-- **CodeCracker:** Electron `app.asar`, XOR flag with a repeating 3-digit code.
-- **TrickyTricks:** encrypted `.tricky` section, anti-debugging, RC4 key from the OS name.
-- **Edge_echo:** Windows PE, hidden encrypted blob, RC4-style decryption.
-- **The Casbah Wraith:** read `isSolved()` first, find a logic/access-control bug, deploy an exploit contract.
-- **anonymous launch:** recover a deleted TLS key log from an ext4 image, decrypt TLS 1.3, correlate logs to find the injected job config and leaked service credentials.
-- **Camel:** Approximate Common Divisor solved with the LLL lattice reduction (secret = the flag).
-- **64ToWhat:** seccomp filter checks syscall `nr` but not `arch` — bypass with 32-bit `int 0x80` syscalls (`open`+`sendfile`).
-- **Pickle Forge:** SSO client secret reused as Flask session key → forge cookie → pickle deserialization RCE reflected in an error message.
+| File / folder | Meaning |
+|---------------|---------|
+| `DESCRIPTION.md` | The challenge text, quoted from the original. |
+| `WRITEUP.md` | The complete solution, written for a beginner. |
+| `files/` | Challenge files as provided (or a manifest if the binary is too large to commit). |
+| `solution/` | Scripts and assembly written while solving. Present only if the challenge was solved. |
 
-## General workflow: reverse engineering
+---
 
-1. Identify the file type from magic bytes (`MZ` = Windows PE, `7f 45 4c 46` = Linux ELF).
-2. Look at imports or symbols to learn what the program can do.
-3. Find hidden data in unusual sections or encoded strings.
-4. Decrypt the blob with the key or algorithm suggested by the code.
-5. Understand the payload and follow the data flow.
-6. Extract the secret and verify the flag format.
+## All challenges
 
-See [WORKFLOW.md](WORKFLOW.md) for the full checklist used here.
+| # | Category | Challenge | Points | Status | Flag |
+|---|----------|-----------|--------|--------|------|
+| 1 | Forensics | [anonymous launch](forensics/challenges/anonymous-launch/) | 500 | Solved | `shellmates{s3://ec3-stage-6ae736f7/keytable-974347_...}` |
+| 2 | Crypto | [Camel](crypto/challenges/camel/) | 475 | Solved | `shellmates{b4by_LLL_3ich_ya_galil}` |
+| 3 | Pwn | [64ToWhat](pwn/challenges/64towhat/) | 500 | Solved | `shellmates{r3tf_t0_0x23_0ld_sch00l_sysc4lls}` |
+| 4 | Web | [Pickle Forge](web/challenges/pickle-forge/) | 500 | Solved | `shellmates{p1ckl3_f0rg3d_s3ss10n_rc3}` |
+| 5 | Web | [Elden Lord: Messmer](web/challenges/elden-lord-messmer/) | 500 | **Unsolved** | — |
+| 6 | Reverse | [LastMission](reverse/challenges/lastmission/) | 50 | Solved | `shellmates{th3_l4st_fr4m3_n3v3r_l13s}` |
+| 7 | Reverse | [CodeCracker](reverse/challenges/codecracker/) | 50 | Solved | `shellmates{w3lc0m3_t0_th3_cr3w_r00k13}` |
+| 8 | Reverse | [TrickyTricks](reverse/challenges/trickytricks/) | 500 | Solved | `shellmates{4n07h3r_7r1ck_up_my_sl33v3}` |
+| 9 | Reverse | [Edge_echo](reverse/challenges/edge-echo/) | 500 | Solved | `shellmates{3dg3_3ch03s_p0st_1337}` |
+| 10 | Blockchain | [The Casbah Wraith](blockchain/challenges/the-casbah-wraith/) | 500 | Solved | Revealed by the CTF platform after solve |
 
-## General workflow: blockchain challenges
+`Dead Air` (network steganography) was analyzed but not solved, so it is not
+included as a solved writeup.
 
-1. Read `Setup.sol` first - `isSolved()` tells you the real goal.
-2. Map the contract state and storage layout.
-3. Identify access-control checks and find a legal way to satisfy them.
-4. Look for compiler or logic bugs in state-changing functions.
-5. Deploy a small exploit contract from the player address.
-6. Call the exploit, verify `isSolved() == true`, then claim the flag on the platform.
+---
+
+## Main tricks by category
+
+### Forensics
+- Recover deleted files from ext4 (`fls`, `icat`, raw-byte carving).
+- Decrypt TLS 1.3 using a recovered key log (`tshark -o tls.keylog_file:...`).
+- Correlate proxy / orchestrator / warehouse logs to rebuild the incident.
+
+### Crypto
+- Spot `x_i = a·b_i + small_i` → Approximate Common Divisor.
+- Build the ACD lattice and run LLL (`fpylll`) to recover the secret.
+
+### Pwn
+- Read the seccomp filter exactly; find the ABI or syscall number it forgot.
+- Bypass with 32-bit `int 0x80` syscalls (`open` + `sendfile`).
+
+### Web
+- Decode Flask session cookies; look for reused secrets.
+- Forge a signed cookie → pickle deserialization RCE reflected in an error.
+
+### Reverse
+- Identify magic bytes (ELF / PE / AppImage), unpack (UPX / asar),
+  find hidden sections, decrypt blobs with keys derived from the program's own logic.
+
+### Blockchain
+- Read `Setup.sol` first; `isSolved()` is the real goal.
+- Map storage, find access-control bugs, deploy a small exploit contract.
+
+---
 
 ## Security note
 
@@ -97,20 +116,6 @@ Never commit real credentials:
 - GitHub personal access tokens
 - Session cookies
 
-Use placeholders such as `<RPC_URL>`, `<PRIVATE_KEY>`, and `<SETUP_ADDRESS>` in writeups, exactly as done in the blockchain writeup.
-
-## Extra workflows (Shellmates challenges)
-
-The four Shellmates writeups include their own detailed walkthroughs. Quick summary:
-
-- **Forensics:** read the handoff → pin the incident minute → find the out-of-policy
-  destination → recover deleted files (`fls`/`icat`/raw carving) → decrypt TLS with
-  the recovered key log → correlate proxy/orchestrator/warehouse logs.
-- **Crypto / lattices:** spot `x_i = a·b_i + small_i` → build the ACD lattice →
-  LLL → recover `a` → verify all remainders are small → decode bytes.
-- **Pwn / seccomp:** read the filter exactly → find the ABI/number it forgot to
-  check → write minimal assembly in that ABI → test locally → send remotely.
-- **Web / sessions:** decode the session cookie → look for reused secrets → forge a
-  signed session → find the deserialization/eval sink → make the sink reflect data.
+Use placeholders such as `<RPC_URL>`, `<PRIVATE_KEY>`, `<SETUP_ADDRESS>`.
 
 Each writeup uses simple analogies so a beginner can follow along.

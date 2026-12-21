@@ -288,7 +288,7 @@ The 10 ether goes to the player, `TARGET.balance` becomes `0`, and `Setup.isSolv
 
 ## 6. Final exploit contract
 
-Saved as [`challenges/the-casbah-wraith/Exploit.sol`](../challenges/the-casbah-wraith/Exploit.sol):
+Saved as [`files/Exploit.sol`](files/Exploit.sol):
 
 ```solidity
 // SPDX-License-Identifier: UNLICENSED
