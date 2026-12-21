@@ -1,0 +1,20 @@
+GRANDVISION 21" CTV  --  SERVICE MANUAL  --  SECTION 7.3
+Remote control RC-21T (RC-5 protocol, 36 kHz)
+----------------------------------------------------------
+System 0 (TV)                     System 2 (Teletext decoder)
+  cmd  key                          cmd  key
+  0-9  digits                        41  HOLD   (freeze page)
+   16  VOLUME +                      43  SIZE   (double height)
+   17  VOLUME -                      44  REVEAL (show concealed)
+   32  PROGRAMME +                   45  MIX
+   33  PROGRAMME -                   46  CANCEL
+   60  TEXT
+   55  RED     (Fastext)
+   54  GREEN   (Fastext)
+   50  YELLOW  (Fastext)
+   52  CYAN    (Fastext)
+
+Note 7.3.4: Teletext keys are transmitted with system address 2.
+Note 7.3.5: PROGRAMME and Fastext keys operate the TV as normal and
+            are also forwarded to the active HDMI source via CEC
+            <User Control Pressed>.

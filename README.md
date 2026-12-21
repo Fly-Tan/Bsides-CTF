@@ -61,9 +61,9 @@ without the original challenge provider.
 │       ├── theescape/
 │       ├── space-miner/
 │       └── tetris/
-├── ml/
+├── misc/
 │   └── challenges/
-│       └── patchwork/
+│       └── couch-potato/          # teletext + IR + HDMI-CEC
 ├── network/
 │   └── challenges/
 │       └── dead-air/              # UNSOLVED: analysis + note about missing files
@@ -112,6 +112,7 @@ Every challenge folder contains:
 | 22 | ML / Privacy | [Patchwork](ml/challenges/patchwork/) | — | Solved | `shellmates{gr4d13nts_n3v3r_f0rg3t}` |
 | 23 | Network | [Dead Air](network/challenges/dead-air/) | — | **Unsolved** (analyzed) | — |
 | 24 | Reverse | [tetris](reverse/challenges/tetris/) | 250 | In progress | — |
+| 25 | Misc | [couch potato](misc/challenges/couch-potato/) | 343 | Solved, flag unconfirmed | `flag{coffee_custard_cake_glazed_with_clotted_cream_and_berries}` (candidate — platform rejected this value) |
 
 ### Unsolved challenges (documented with description, provided files and analysis)
 
@@ -166,6 +167,16 @@ solver can continue from where we stopped:
 ### ML / Privacy
 - Deep Leakage from Gradients (iDLG): reconstruct private training images
   from the gradients alone, then assemble the pieces.
+
+### Misc
+- Decode RC-5 from a logic-analyser capture (biphase, 14 bits, toggle bit) and
+  map command numbers with the service manual.
+- Decode HDMI-CEC bit-banging: 3.7 ms start bit, 2.4 ms data bits, opcode
+  `0x64` = `Set OSD String` (the hint channel).
+- Parse `.t42` teletext: Hamming 8/4 addresses, row 0 header (page, subpage,
+  clock `HH:MM/SS`), row 27 = hidden Fastext links.
+- Rebuild teletext block-mosaic characters into 80×9 pixel bitmaps to read the
+  concealed 5×7 text, then use CRC-8 checksums to pick the right fragments.
 
 ### Blockchain
 - Read `Setup.sol` first; `isSolved()` is the real goal.
