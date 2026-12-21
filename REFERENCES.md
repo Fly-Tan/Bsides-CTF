@@ -3,6 +3,10 @@
 External writeup index this repo mirrors and cross-references. Open these in a
 browser to browse the original writeups by category or event.
 
+## Quick link
+
+- **Reverse Engineering writeups:** https://marouanemess.github.io/ctf-writeups/categories/rev.html
+
 ## Index
 
 - All writeups: https://marouanemess.github.io/ctf-writeups/index.html#writeups
