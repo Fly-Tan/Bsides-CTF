@@ -6,3 +6,6 @@ out.txt
 chall
 *.bin
 .DS_Store
+
+# Except challenge-provided fake flags used for local testing
+!crypto/challenges/gauloises/files/flag.txt

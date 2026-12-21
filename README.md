@@ -44,6 +44,9 @@ A repeatable process is in [WORKFLOW.md](WORKFLOW.md).
 │       ├── codecracker/
 │       ├── trickytricks/
 │       └── edge-echo/
+├── network/
+│   └── challenges/
+│       └── dead-air/              # UNSOLVED: analysis + note about missing files
 └── blockchain/
     └── challenges/
         └── the-casbah-wraith/
@@ -75,9 +78,14 @@ Every challenge folder contains:
 | 9 | Reverse | [Edge_echo](reverse/challenges/edge-echo/) | 500 | Solved | `shellmates{3dg3_3ch03s_p0st_1337}` |
 | 10 | Blockchain | [The Casbah Wraith](blockchain/challenges/the-casbah-wraith/) | 500 | Solved | Revealed by the CTF platform after solve |
 | 11 | Crypto | [Gauloises](crypto/challenges/gauloises/) | 50 | Solved | `shellmates{4f02cb4cdb34fdd82694cc260a153fcc}` |
+| 12 | Network | [Dead Air](network/challenges/dead-air/) | — | **Unsolved** (analyzed) | — |
 
-`Dead Air` (network steganography) was analyzed but not solved, so it is not
-included as a solved writeup.
+For unsolved challenges we still commit every source file we have:
+
+- **Elden Lord: Messmer** — complete runnable source in `files/` plus `ANALYSIS.md`.
+- **Dead Air** — analyzed but not solved; the original files were not preserved,
+  so the folder contains `DESCRIPTION.md`, `ANALYSIS.md` and a note in `files/`
+  explaining what is missing. If you have the original files, please add them.
 
 ---
 
