@@ -1,0 +1,5 @@
+services:
+  babybof:
+    build: .
+    ports: ["12002:12002"]
+    restart: unless-stopped

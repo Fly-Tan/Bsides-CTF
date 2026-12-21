@@ -1,0 +1,7 @@
+services:
+  messmer:
+    build: .
+    ports: ["7000:7000"]
+    environment:
+      MESSMER_FLAG: "shellmates{local_test_messmer_flag}"
+    restart: unless-stopped
