@@ -59,7 +59,8 @@ without the original challenge provider.
 │       ├── trickytricks/
 │       ├── edge-echo/
 │       ├── theescape/
-│       └── space-miner/
+│       ├── space-miner/
+│       └── tetris/
 ├── ml/
 │   └── challenges/
 │       └── patchwork/
@@ -110,14 +111,23 @@ Every challenge folder contains:
 | 21 | Reverse | [Space Miner](reverse/challenges/space-miner/) | — | Solved | `shellmates{m1n3_1000_1s_just_4_sugg3st10n}` |
 | 22 | ML / Privacy | [Patchwork](ml/challenges/patchwork/) | — | Solved | `shellmates{gr4d13nts_n3v3r_f0rg3t}` |
 | 23 | Network | [Dead Air](network/challenges/dead-air/) | — | **Unsolved** (analyzed) | — |
+| 24 | Reverse | [tetris](reverse/challenges/tetris/) | 250 | In progress | — |
 
-For unsolved challenges we still commit every source file we have:
+### Unsolved challenges (documented with description, provided files and analysis)
 
-- **Elden Lord: Messmer** (web/SSTI) — complete runnable source in `files/` plus `ANALYSIS.md`.
-- **Dead Air** (network steganography) — analyzed but not solved; the original
-  files were not preserved, so the folder contains `DESCRIPTION.md`,
-  `ANALYSIS.md` and a note in `files/` explaining what is missing.
-  If you have the original files, please add them.
+Even the challenges that were **not** solved are kept in the repo, with their
+description, the original files, and all analysis notes so far — so a future
+solver can continue from where we stopped:
+
+- [Elden Lord: Messmer](web/challenges/elden-lord-messmer/) — Web / SSTI. Complete
+  runnable source in `files/`, plus `DESCRIPTION.md`, `ANALYSIS.md`, a full
+  `WRITEUP.md` (the Jinja2 filter-only SSTI payload works locally and reads a
+  fake flag) and `solution/`. The live Flask backend is gated behind an Express
+  game portal, so the remote flag was never captured.
+- [Dead Air](network/challenges/dead-air/) — network steganography, analyzed but
+  not solved. The original files were not preserved, so the folder contains
+  `DESCRIPTION.md`, `ANALYSIS.md` and a note in `files/` explaining what is
+  missing. If you have the original files, please add them.
 
 ---
 
