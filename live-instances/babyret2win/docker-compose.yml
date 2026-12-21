@@ -1,0 +1,5 @@
+services:
+  babyret2win:
+    build: .
+    ports: ["12004:12004"]
+    restart: unless-stopped

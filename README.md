@@ -13,10 +13,15 @@ Each writeup explains:
 
 A repeatable process is in [WORKFLOW.md](WORKFLOW.md).
 
-Provider-hosted services (live websites, TCP services, blockchain RPC) have
-been re-created as runnable local replicas in
-[LOCAL_INSTANCES.md](LOCAL_INSTANCES.md), so the solutions can be tested
-without the original challenge provider.
+Want to run the challenges again? Two collections recreate the challenges that
+originally needed a live service, so you can test your exploits offline:
+
+- [`live-instances/`](live-instances/) — faithful Docker replicas (using the
+  exact binaries shipped with each challenge) for all 8 network/web services,
+  each with a placeholder flag you can swap out. Verified end-to-end.
+- [`LOCAL_INSTANCES.md`](LOCAL_INSTANCES.md) / `local-instances/` — an additional
+  set covering provider-hosted services (websites, TCP services, blockchain
+  RPC) with ready-to-run local solvers.
 
 ---
 
@@ -26,6 +31,10 @@ without the original challenge provider.
 .
 ├── README.md                  # this file
 ├── WORKFLOW.md                # general "how to solve any CTF" guide
+├── live-instances/            # faithful, verified local copies of live services
+│   └── docker-compose.yml     #   docker compose up -d --build
+├── local-instances/           # additional provider-service replicas + solvers
+│   └── (see LOCAL_INSTANCES.md)
 ├── forensics/
 │   └── challenges/
 │       └── anonymous-launch/

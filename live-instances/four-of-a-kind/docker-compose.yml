@@ -1,0 +1,5 @@
+services:
+  four-of-a-kind:
+    build: .
+    ports: ["11103:11103"]
+    restart: unless-stopped

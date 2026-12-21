@@ -1,0 +1,5 @@
+services:
+  babyheap:
+    build: .
+    ports: ["12003:12003"]
+    restart: unless-stopped
