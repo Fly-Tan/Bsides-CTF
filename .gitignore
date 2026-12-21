@@ -11,4 +11,4 @@ chall
 !crypto/challenges/gauloises/files/flag.txt
 
 # Local replica flags are fake placeholders and are safe to commit
-!local-instances/**/flag.txt
+!**/local-instance/flag.txt
