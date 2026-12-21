@@ -1,0 +1,7 @@
+The-Challenge/
+├── level.dat
+├── icon.png
+├── data/
+└── dimensions/minecraft/overworld/
+    ├── region/
+    └── entities/

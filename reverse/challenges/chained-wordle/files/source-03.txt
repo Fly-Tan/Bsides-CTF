@@ -1,0 +1,7 @@
+Part %u (%u characters):
+Correct.
+shellmates{%s_%s_%s}
+Final check failed.
+All three parts correct!
+abcdefghijklmnopqrstuvwxyz0123456789
+mprotect

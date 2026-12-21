@@ -1,0 +1,7 @@
+[libarray] chunk 0 PAL  len=96
+[libarray] palette: 32 entries
+[libarray] chunk 1 PIX  len=24416
+[libarray] pixels: 80x64, 24416 bytes, digest 6af3033c
+[libarray] chunk 2 CMT  len=288
+[libarray] comment: legacy export note
+worker crashed (SIGSEGV), core dumped to /var/crash

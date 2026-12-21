@@ -1,0 +1,6 @@
+[*] /omen-gate/raise : 200 True /omen-gate-8cc47820fb57527c921f32ff/
+[*] /morgott/configure (pollution) : 500 (RangeError attendu, la pollution persiste)
+[*] /morgott/sanctum : ... "firstHalf":"y0u_4r3_th3" ...
+[+] firstHalf  = y0u_4r3_th3
+[+] secondHalf = 3ld3n_l0rd_54c21bdf2075
+[+] FLAG : shellmates{y0u_4r3_th3_3ld3n_l0rd_54c21bdf2075}

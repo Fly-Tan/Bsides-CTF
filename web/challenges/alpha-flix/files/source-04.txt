@@ -1,0 +1,5 @@
+PATCH /api/account/update
+Content-Type: application/json
+Cookie: session=...
+
+{"username":"u737636699","email":"u737636699@example.com","plan":"premium"}

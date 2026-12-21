@@ -1,0 +1,11 @@
+POST /api/v1/auth/register
+POST /api/v1/auth/login
+GET  /api/v1/feed
+POST /api/v1/posts
+GET  /api/v1/users/{handle}
+POST /api/v1/users/{id}/follow
+DEL  /api/v1/users/{id}/follow
+GET  /api/v1/search?q=
+GET  /api/v1/messages/conversations
+GET  /api/v1/messages/conversations/{id}
+POST /api/v1/messages/conversations/{id}/messages

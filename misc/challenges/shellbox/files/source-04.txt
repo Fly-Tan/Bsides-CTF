@@ -1,0 +1,7 @@
+[*] 3 videos premium dans le catalogue
+[*] The Vault: Director's Cut (7f4c2b1e-..., 48 s)
+    4 morceaux telecharges via /video/seek-preview
+[*] Aurora: Behind the Scenes (c2a8e5d1-..., 33 s)
+    3 morceaux telecharges via /video/seek-preview
+[*] The Secret Signal (6b3d9f7a-..., 51 s)
+    4 morceaux telecharges via /video/seek-preview

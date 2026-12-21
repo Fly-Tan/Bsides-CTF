@@ -1,0 +1,8 @@
+{
+  "ts": "2026-12-13T23:48:51Z",
+  "event": "maintenance_queued",
+  "action": "set-template-autoupdate",
+  "request_id": "7cd8c517-f0f7-443a-8a2e-c8a392e55dfd",
+  "mount_id": "560b0fb721d04cccd4286f7e592068aefc483075d63534599d5213889e4d4017",
+  "result": "QUEUED"
+}

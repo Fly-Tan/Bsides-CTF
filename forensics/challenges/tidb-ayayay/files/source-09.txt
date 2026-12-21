@@ -1,0 +1,12 @@
+17:54:13 GET  /wp-login.php                                      200
+17:54:23 POST /wp-login.php                                      302  (admin login succeeded)
+17:54:45 POST /wp-admin/update.php?action=upload-plugin          200
+17:54:48 GET  /wp-admin/plugins.php?action=activate&plugin=perf-cache-tools%2Fperf-cache-tools.php
+17:55:35 GET  /wp-admin/admin.php?page=pct-tools                 200
+17:55:41 POST /wp-json/pct/v1/diag                               500  (1st attempt, stream 689)
+18:00:15 GET  /wp-admin/admin.php?page=pct-tools                 200
+18:00:22 POST /wp-json/pct/v1/diag                               200  (stream 1072)
+18:01:45 GET  /wp-admin/admin.php?page=pct-tools                 200
+18:01:53 POST /wp-json/pct/v1/diag?scope=account                 200  (stream 1205)
+18:05:55 GET  /wp-admin/admin.php?page=pct-tools                 200
+18:06:02 POST /wp-json/pct/v1/sync                               200  (stream 1554)

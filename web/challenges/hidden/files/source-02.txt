@@ -1,0 +1,21 @@
+server {
+    listen 443 ssl;
+    server_name _;
+
+    location / {
+        proxy_pass http://notes:8000;
+    }
+}
+
+server {
+    listen 443 ssl;
+    server_name php.localhost;
+
+    allow 127.0.0.1;
+    allow 192.168.0.0/16;
+    deny all;
+
+    location / {
+        proxy_pass http://php:80;
+    }
+}

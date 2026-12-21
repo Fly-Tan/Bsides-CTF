@@ -1,0 +1,5 @@
+GET /status?msg=S1 HTTP/1.1
+Host: x
+
+GET /api/me HTTP/1.1
+X-Pad:

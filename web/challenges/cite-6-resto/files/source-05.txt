@@ -1,0 +1,6 @@
+GET /api/me HTTP/1.1
+X-Pad: GET /dashboard HTTP/1.1
+Host: resto.cite6.local
+cookie: session=<ADMIN_SESSION>
+user-agent: cite6-resto-bot/1.0
+Connection: keep-alive

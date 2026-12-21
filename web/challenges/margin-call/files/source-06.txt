@@ -1,0 +1,5 @@
+[*] Compte client : k_509730924b
+[*] Cas créé : #11
+[*] 6 annotations ajoutées (grille dense, dernière en haut à droite)
+[*] Cas soumis à la file de revue ; attente du bot...
+[+] Flag récupéré : shellmates{th3_m4rg1n_m4d3_th3_c4ll}

@@ -1,0 +1,7 @@
+> fetch http://127.1:8232/
+[*] fetching http://127.1:8232/
+HTTP/1.1 200 OK
+server: uvicorn
+content-type: application/json
+
+{"service":"admin panel"}

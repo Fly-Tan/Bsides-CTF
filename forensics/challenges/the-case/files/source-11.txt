@@ -1,0 +1,29 @@
+Host:                  DESKTOP-9H6ND5Q
+Target account:        graychi
+Recovered password:    bawhoosh
+
+C2:                    185.220.101.47:8080
+C2 URL:                http://185.220.101.47:8080/gate.php/update.ps1
+Beacon User-Agent:     Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+
+Rogue account:         svc_backup
+Rogue password:        NoGameNoLife123##
+Rogue group:           Administrators
+
+Scheduled task:        \SystemUpdateTask
+Task script:           C:\ProgramData\Updates\msupdate.ps1
+Task trigger:          every 30 minutes, SYSTEM, highest privileges
+
+Service name:          WinDefendUpd
+Service display name:  Windows Defender Update
+Service binary:        C:\ProgramData\Updates\svc.exe -k netsvc
+Service start:         automatic, LocalSystem
+
+Run key:               HKCU\Software\Microsoft\Windows\CurrentVersion\Run
+Run value:             OneDriveSync
+Run data:              powershell.exe -NoProfile -w hidden -File C:\ProgramData\Updates\msupdate.ps1
+
+Staged archive:        C:\ProgramData\Updates\backup.tar
+Staging directory:     C:\ProgramData\Updates\exfil
+
+Hijacked task:         \MicrosoftEdgeUpdateTaskMachineUA (action: cmd.exe)

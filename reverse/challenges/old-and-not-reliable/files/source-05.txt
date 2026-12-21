@@ -1,0 +1,5 @@
+lea    rbp, [rsp+0x20]        ; local buffer
+mov    rdx, rbx               ; rbx = chunk length (288)
+mov    rsi, [rsp+0x10]        ; pointer to decrypted data
+mov    rdi, rbp
+call   memcpy

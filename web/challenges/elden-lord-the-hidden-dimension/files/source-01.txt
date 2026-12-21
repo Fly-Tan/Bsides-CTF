@@ -1,0 +1,5 @@
+const (
+    PORT          = ":1337"
+    FIRST_DIM_HOST = "127.0.0.1:3000"
+    HIDDEN_PATH   = "/hidden-dimension"
+)

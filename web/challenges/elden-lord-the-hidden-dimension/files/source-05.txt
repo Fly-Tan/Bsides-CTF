@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+x-powered-by: Express
+content-type: image/png
+x-hidden-dimension: Thou hast slipped the seams of the world. Render what the flame has written.
+content-length: 832358
+...
+<PNG ...>

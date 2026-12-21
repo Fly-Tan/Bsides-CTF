@@ -1,0 +1,4 @@
+attack() :
+  rdi = hero
+  rax = [hero]        = hero + 0x300
+  call [rax]          = setcontext(rdi = hero)

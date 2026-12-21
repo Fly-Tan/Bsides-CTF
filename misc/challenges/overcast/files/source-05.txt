@@ -1,0 +1,4 @@
+golden-image/README.md
+golden-image/bootstrap.sh
+golden-image/launcher.py
+golden-image/logs/launcher.log

@@ -1,0 +1,14 @@
+Internet
+   |
+   v
+TLS nginx stream :9305
+   |
+   v
+edge (Go, HTTP/2 -> HTTP/1.1)
+   |
+   v
+nginx :8080
+   |-- /bot/login  -> staff:8002
+   |-- /internal/  -> 403
+   |-- /fr/        -> app:8000 (cached)
+   `-- /           -> app:8000

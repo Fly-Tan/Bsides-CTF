@@ -1,0 +1,15 @@
+Internet
+   |
+   | POST /alert (JSON)
+   v
+Alerty web app
+   |
+   | deepMerge -> Object.prototype.headers = { x-remote: catcher }
+   |
+   | fetch("http://127.0.0.1:6767/")
+   v
+flag service (127.0.0.1:6767)
+   |
+   | sees x-remote, POSTs FLAG to it
+   v
+webhook.site / our catcher

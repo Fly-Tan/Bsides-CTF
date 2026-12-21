@@ -1,0 +1,6 @@
+Policies/
+├── README.txt
+├── handover.zip
+└── SYSVOL/shellmates.local/Policies/{B8F73A60-47EF-4DB4-B9F8-D37F3C542E81}/
+    ├── GPT.INI
+    └── Machine/Preferences/Groups/Groups.xml

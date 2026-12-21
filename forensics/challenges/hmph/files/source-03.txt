@@ -1,0 +1,5 @@
+[+] Pyinstaller version: 2.1+
+[+] Python version: 3.9
+[+] Found 61 files in CArchive
+[+] Found 100 files in PYZ archive
+[+] Possible entry point: svc_telemetry.pyc

@@ -1,0 +1,4 @@
+POST /chat
+Content-Type: application/json
+
+{"message":"From: ...\nTo: fares@company.ai\nSubject: ...\n\n..."}

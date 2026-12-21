@@ -1,0 +1,5 @@
+[*] Envoi de la requête pipelinée (POST / + GET /hidden-dimension)…
+[*] 2 réponse(s) HTTP reçue(s), 833060 octets
+[*] Réponse cachée : HTTP/1.1 200 OK | Content-Type: image/png | 832358 octets
+[+] Image sauvée : .../hidden.png
+[+] Flag (texte lisible sur l'image) : shellmates{sl1pp3d_thr0ugh_th3_s34ms}

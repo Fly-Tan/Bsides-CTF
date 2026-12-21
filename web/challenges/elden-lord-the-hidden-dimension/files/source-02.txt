@@ -1,0 +1,11 @@
+func securityMiddleware(next http.HandlerFunc) http.HandlerFunc {
+    return func(w http.ResponseWriter, r *http.Request) {
+        ...
+        if strings.Contains(r.URL.Path, HIDDEN_PATH) {
+            http.NotFound(w, r)
+            return
+        }
+        ...
+        next(w, r)
+    }
+}

@@ -1,0 +1,4 @@
+[*] round 1: house=paper -> play scissors -> win streak=1
+...
+[*] round 7: house=scissors -> play rock -> win streak=7
+[+] FLAG: shellmates{1_CAME_T0_PLAY_R0CK_PAPER_SC1SS0RS_AND_LEFT_W1TH_A_DEGREE_1N_F1NANC1AL_FRAUD}

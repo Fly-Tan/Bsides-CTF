@@ -1,0 +1,8 @@
+$ nm -n chall | grep -E 'gadgets|vuln|main'
+00000000004011b6 T gadgets
+0000000000401285 T vuln
+0000000000401344 T main
+
+$ objdump -d -M intel chall
+  4011d1: 5f             pop rdi
+  4011d2: c3             ret

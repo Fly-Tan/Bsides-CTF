@@ -1,0 +1,7 @@
+libarray vault // password:
+wrong password
+access granted // artifact written to %s
+unp4ck_th3_c0r3
+ARV1-IV!
+/tmp/.arv_
+.jpg

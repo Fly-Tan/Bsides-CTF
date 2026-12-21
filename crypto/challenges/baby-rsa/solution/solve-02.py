@@ -1,0 +1,4 @@
+phi = (p - 1) * (q - 1)
+d = pow(e, -1, phi)
+m = pow(c, d, n)
+flag = long_to_bytes(m)

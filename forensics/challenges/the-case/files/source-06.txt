@@ -1,0 +1,5 @@
+4720  A user account was created             -> svc_backup
+4722  A user account was enabled
+4738  A user account was changed
+4724  An attempt was made to reset password
+4732  A member was added to a local group    -> Administrators

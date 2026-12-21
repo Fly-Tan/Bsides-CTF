@@ -1,0 +1,4 @@
+PyMarshal_ReadObjectFromString
+_pyinstaller_pyz
+_MEIPASS
+pyi-python-flag

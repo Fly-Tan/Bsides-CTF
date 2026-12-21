@@ -1,0 +1,7 @@
+leak2[:0x60] =
+  offset 0x00 : vptr        = base_PIE + 0x5c18   (vtable for Warrior + 0x10)
+  offset 0x08 : ptr chaîne  = hero + 0x18         (SSO)
+  offset 0x10 : longueur    = 4
+  offset 0x18 : "AAAA"
+  offset 0x28 : hp          = 0x78
+  offset 0x40 : party->members[0] = hero

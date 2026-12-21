@@ -1,0 +1,9 @@
+[08:18:21.493] EID 201
+TaskName:     \MicrosoftEdgeUpdateTaskMachineUA
+ActionName:   cmd.exe
+ResultCode:   0
+EnginePID:    2424
+
+[08:18:21.493] EID 102
+TaskName:     \MicrosoftEdgeUpdateTaskMachineUA
+UserContext:  DESKTOP-9H6ND5Q\graychi

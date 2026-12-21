@@ -1,0 +1,18 @@
+{
+  "generated_utc": "2026-12-16T18:33:56Z",
+  "principals_observed": 61,
+  "principals_expected": 60,
+  "findings": [
+    {
+      "principal": "wc_cache_sync@%",
+      "issue": "principal not in provisioning inventory or service-account register",
+      "plugin": "mysql_native_password",
+      "password_last_changed_utc": "2026-12-16 18:06:02",
+      "global_privileges": [
+        "SUPER", "CREATE_USER", "GRANT", "SELECT", "INSERT", "UPDATE",
+        "DELETE", "DROP", "PROCESS", "SHUTDOWN"
+      ],
+      "severity": "high"
+    }
+  ]
+}

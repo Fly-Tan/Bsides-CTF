@@ -1,0 +1,4 @@
+dlfile gfx/dust2pro/logo.bmp
+dlfile sound/dust2pro/welcome.wav
+dlfile sound/dust2pro/round_start.wav
+dlfile sound/dust2pro/round_end.wav

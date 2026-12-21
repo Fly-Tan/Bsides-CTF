@@ -1,0 +1,14 @@
+{
+  "reservations": [
+    {
+      "day": "x",
+      "meal": "Lunch",
+      "note": "Alphactf{i_thought_cite_6_resto_is_unhackable_but_apparently_you_are_a_rael_hacker}",
+      "status": "Confirmed",
+      "user": "resto-bot"
+    }
+  ],
+  "role": "admin",
+  "total": 1,
+  "user": "resto-bot"
+}

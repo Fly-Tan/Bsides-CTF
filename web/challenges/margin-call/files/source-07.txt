@@ -1,0 +1,6 @@
+Reviewer checklist for localization QA.
+
+Case 11: Localization review
+Internal reference: shellmates{th3_m4rg1n_m4d3_th3_c4ll}
+
+Please confirm terminology and context before replying to the client.

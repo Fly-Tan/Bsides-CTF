@@ -1,0 +1,15 @@
+.action-tray{
+  position: fixed;
+  position-anchor: --review-control;
+  position-area: top right;
+  position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+  container-type: anchored;
+}
+.action-row{
+  display:flex;
+  flex-direction:row;
+  reading-flow:flex-visual;
+}
+@container anchored(fallback: flip-block flip-inline){
+  .action-row{flex-direction:row-reverse}
+}

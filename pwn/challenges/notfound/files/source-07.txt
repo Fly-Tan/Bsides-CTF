@@ -1,0 +1,5 @@
+BSS+0x00 : 40 bytes of padding
+BSS+0x28 : canary (8 bytes)           <- checked at the end of vuln
+BSS+0x30 : fake saved rbp (8 bytes)
+BSS+0x38 : start of the ROP chain
+BSS+0x100: fake ret2dlresolve structures (data_addr = 0x404900)

@@ -1,0 +1,4 @@
+rbp-0x30  buf[40]           (0x28 = 40 bytes)
+rbp-0x08  canary            (buf + 0x28)
+rbp       saved rbp         (buf + 0x30)
+rbp+0x08  return address    (buf + 0x38)

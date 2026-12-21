@@ -1,0 +1,10 @@
+<map>
+    <long name="vault_created_at" value="1797521156277" />
+    <long name="registered_at" value="1797521165000" />
+    <string name="phone">+213 556 ff dd 09</string>
+    <string name="build">3.2.7</string>
+    <long name="vault_version" value="3" />
+    <string name="handle">t4k1</string>
+    <string name="vault_seed">432a577f2e4322f4f5f79ebe14ae92692ffabc3229108e5957d9469c29b553a7</string>
+    ...
+</map>

@@ -1,0 +1,13 @@
+token: 55qmo43r1vk3akko
+python3  -> reversed
+node     -> uppercase
+ruby     -> twice
+bash     -> length
+file (base64):
+
+  [v] python3  okka3kv1r34omq55
+  [v] node     55QMO43R1VK3AKKO
+  [v] ruby     55qmo43r1vk3akko55qmo43r1vk3akko
+  [v] bash     16
+
+[+] Everyone understood you: shellmates{0n3_f1l3_f0ur_t0ngu3s_r34l_p0lygl0t}

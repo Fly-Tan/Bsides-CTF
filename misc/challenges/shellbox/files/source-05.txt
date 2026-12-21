@@ -1,0 +1,25 @@
+[STREAM]
+codec_name=vp9
+codec_type=video
+
+[STREAM]
+codec_name=opus
+codec_type=audio
+
+[STREAM]
+codec_name=ass
+codec_type=subtitle
+TAG:language=eng
+TAG:title=Signal transcript
+
+[STREAM]
+codec_name=ttf
+codec_type=attachment
+TAG:filename=ShellboxBlank.ttf
+TAG:mimetype=application/x-truetype-font
+
+[STREAM]
+codec_name=ttf
+codec_type=attachment
+TAG:filename=ShellboxSignal1.ttf
+TAG:mimetype=application/x-truetype-font

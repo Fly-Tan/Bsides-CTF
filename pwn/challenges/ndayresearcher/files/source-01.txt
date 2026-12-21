@@ -1,0 +1,7 @@
+  n-day research lab  //  box: lab-07
+  ------------------------------------------------------------
+  A glibc advisory landed this morning (~/ADVISORY.txt).
+  No public PoC yet. Prove this box is exploitable: read /root/flag.txt.
+  ------------------------------------------------------------
+researcher@challenge:~$ id
+uid=1001(researcher) gid=1001(researcher) groups=1001(researcher)

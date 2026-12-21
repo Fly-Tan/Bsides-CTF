@@ -1,0 +1,4 @@
+POST /api/register
+Content-Type: application/json
+
+{"username":"u737636699","email":"u737636699@example.com","password":"pass123"}

@@ -1,0 +1,12 @@
+res://port.gd
+res://port.tscn
+res://route_book.gd
+res://course.gd
+res://harbour.gd
+res://yard.gd
+res://navigator.gd
+res://chart.gd
+res://atlas_view.gd
+res://bin/meridian.gdextension
+res://bin/libmeridian.so
+...

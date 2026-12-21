@@ -1,0 +1,4 @@
+{
+  "error": "The Premium plan cannot be changed here. Add Plus first.",
+  "fields": {"plan": "Premium is not available through this form."}
+}

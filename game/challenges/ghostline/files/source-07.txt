@@ -1,0 +1,4 @@
+POST /v9/session
+Content-Type: text/plain
+
+(empty body)

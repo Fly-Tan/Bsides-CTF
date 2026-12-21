@@ -1,0 +1,5 @@
+> read /etc/passwd
+[-] absolute paths are not allowed
+> read ../etc/passwd
+[*] reading files/etc/passwd
+[-] not found

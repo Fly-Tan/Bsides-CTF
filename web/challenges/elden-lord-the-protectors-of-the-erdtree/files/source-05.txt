@@ -1,0 +1,4 @@
+POST https://web-elden-lord.challenges.bsides.shellmates.club/omen-gate/raise
+GET  https://.../omen-gate-<ward>/morgott
+POST https://.../omen-gate-<ward>/morgott/configure
+...

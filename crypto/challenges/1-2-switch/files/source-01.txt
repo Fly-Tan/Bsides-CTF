@@ -1,0 +1,5 @@
+N = p − Σ_{r : g(r)=0} χ(h(r))
+
+χ(a) =  1   if a is a non-zero square
+        0   if a = 0
+       −1   otherwise

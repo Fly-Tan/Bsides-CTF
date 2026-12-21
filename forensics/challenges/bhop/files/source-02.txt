@@ -1,0 +1,5 @@
+admin_1 :  yo, you there?
+admin_2 :  yeah. ops asked me to pass you the third part of the flag
+admin_1 :  not here, everyone on the server can read this chat
+admin_2 :  ok, sending it on our admin channel
+admin_1 :  got it. thanks

@@ -1,0 +1,4 @@
+Program terminated with signal SIGSEGV
+#0  0x0000000013372000 in ?? ()
+rip = 0x0000000013372000
+rsp = 0x7ffedc180070

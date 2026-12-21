@@ -1,0 +1,14 @@
+{
+  "__proto__": {
+    "clearance": 5,
+    "allowProtoPropertiesByDefault": true,
+    "allowProtoMethodsByDefault": true,
+    "allowedProtoMethods": {
+      "constructor": true,
+      "__defineGetter__": true,
+      "__defineSetter__": true,
+      "__lookupGetter__": true
+    },
+    "allowedProtoProperties": { "__proto__": true }
+  }
+}

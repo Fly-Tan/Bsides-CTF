@@ -1,0 +1,12 @@
+alice
+marcus_sec
+dev_nora
+ops_yacine
+sara_codes
+amine_ml
+ines_qa
+karim_net
+lina_ui
+maya_data
+walid_ops
+youcef_cloud

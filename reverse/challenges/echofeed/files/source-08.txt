@@ -1,0 +1,4 @@
+marcus_sec: Did the old archive import ever finish?
+alice:      Almost. I still keep the private notes in the old conversation.
+marcus_sec: Keep the final flag message here so we do not lose it.
+alice:      Alphactf{good_job_Android_go_brrrrr}

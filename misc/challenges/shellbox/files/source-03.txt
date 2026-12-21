@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+x-video-duration: 48
+x-preview-start: 0
+x-preview-end: 15
+cache-control: no-store
+content-type: video/webm
+content-length: 465786

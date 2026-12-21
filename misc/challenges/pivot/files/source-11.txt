@@ -1,0 +1,4 @@
+> read ..%2f..%2f..%2fopt%2fapp%2ffiles%2fagent_g_flag.txt
+
+== /root/flag.txt
+shellmates{r34d_f3tch_p1v0t_z1p_sl1p_r00t}

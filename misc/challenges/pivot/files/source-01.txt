@@ -1,0 +1,8 @@
++-------------+
+|  P I V O T  |
++-------------+
+
+commands:
+  read <path>    read a file from files/
+  fetch <url>    fetch a url
+  exit

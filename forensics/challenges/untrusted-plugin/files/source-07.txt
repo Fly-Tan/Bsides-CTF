@@ -1,0 +1,21 @@
+<?php
+declare(strict_types=1);
+
+// Customer-owned plugin loaded during normal site bootstrap.
+if (getenv('SITEWARDEN_JOB') !== 'set-template-autoupdate') {
+    return;
+}
+
+$stamp = gmdate('Y-m-d\TH:i:s\Z');
+$record = [
+    'ts' => $stamp,
+    'pid' => getmypid(),
+    'euid' => posix_geteuid(),
+    'egid' => posix_getegid(),
+    'mntns' => readlink('/proc/self/ns/mnt'),
+    'pidns' => readlink('/proc/self/ns/pid'),
+    'userns' => readlink('/proc/self/ns/user'),
+    'host_docker_socket' => file_exists('/var/run/docker.sock'),
+];
+$out = dirname(__DIR__, 2) . '/.cache/diag-4b4c328275.json.gz';
+file_put_contents($out, gzencode(json_encode($record, JSON_THROW_ON_ERROR) . "\n"));

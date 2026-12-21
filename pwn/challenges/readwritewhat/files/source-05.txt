@@ -1,0 +1,7 @@
+[+] Base PIE: 0x5576dcf30000
+[*] Wrote 4 bytes.
+--- 56 bytes ---
+shellmates{pr0c_s3lf_m3m_d03snt_c4r3_4b0ut_p3rm1ss10ns}
+
+--- end ---
+FLAG: shellmates{pr0c_s3lf_m3m_d03snt_c4r3_4b0ut_p3rm1ss10ns}

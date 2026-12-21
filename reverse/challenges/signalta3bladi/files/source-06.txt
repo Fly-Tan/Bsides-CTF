@@ -1,0 +1,7 @@
+[ 1] c_sleepwell / sleepwell: 'wesh, rak hna?'
+[ 2] c_sleepwell / t4k1: 'hna khoya. installitha mn link ta3ek'
+...
+[ 7] c_sleepwell / sleepwell: "hada token ta3 l'demo. ma tdirhch f screenshot w ma t9olhch l7ad"
+[ 8] c_sleepwell / sleepwell: 'shellmates{w4sl4_s34l3d_bu7_n07_s3cr37}'
+...
+[25] c_coach / Coach: "tnajem tchouf slide 14? l'diagramme ta3 Android task snapshots mch wad7"

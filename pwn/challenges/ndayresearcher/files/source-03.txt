@@ -1,0 +1,5 @@
+$ locale -a
+C
+C.utf8
+POSIX
+ja_JP.UTF-8

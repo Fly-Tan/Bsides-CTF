@@ -1,0 +1,7 @@
+$null = New-LocalUser -Name 'svc_backup' `
+  -Password (ConvertTo-SecureString 'NoGameNoLife123##' -AsPlainText -Force) `
+  -FullName 'Backup Service' `
+  -Description 'System backup service' `
+  -AccountNeverExpires -PasswordNeverExpires
+
+Add-LocalGroupMember -Group 'Administrators' -Member 'svc_backup'

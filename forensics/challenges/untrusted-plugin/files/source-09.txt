@@ -1,0 +1,4 @@
+action         = set-template-autoupdate
+request-uuid   = 7cd8c517-f0f7-443a-8a2e-c8a392e55dfd
+site-uuid      = 7712c972-ccd2-43b4-a30a-81f95b1c3845
+execution-uuid = 0b4b3b31-b846-47bd-b013-56cc23857efa

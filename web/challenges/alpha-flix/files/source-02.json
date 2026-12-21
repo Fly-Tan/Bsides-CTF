@@ -1,0 +1,8 @@
+"urls": {
+  "1": "/assets/episodes/ep-01.jpg",
+  "2": "/assets/episodes/ep-02.jpg",
+  ...
+  "7": "/assets/episodes/ep-07.jpg",
+  "9": "/assets/episodes/ep-09.jpg",
+  "10": "/assets/episodes/ep-10.jpg"
+}

@@ -1,0 +1,5 @@
+--tx-ring 640
+--decoded-retain 6
+--rx-cache 96
+--aux-profile /opt/mta/etc/aux.d/profile.bin
+--station-id 2040966425

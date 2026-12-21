@@ -1,0 +1,9 @@
+[*] 809 CAM décodés dans les segments du core
+[*] pseudonymes du véhicule (rotation de tickets) :
+    ['0x3ca0024c', '0x3e3ceb2e', '0x3fd1259e', '0x48010d4d',
+     '0x505670eb', '0x61784f50', '0x79a6ad19']
+[*] 647 CAM uniques ordonnés à partir de generationDeltaTime=35954
+[+] copie complète @ index 118: shellmates{gr4nd_th3ft_4ut0_thr0ugh_th3_3xt3r10r_l1ghts_R3SP3CT+} (séparateur suivant: 9cbeaa550141)
+[+] copie complète @ index 260: shellmates{gr4nd_th3ft_4ut0_thr0ugh_th3_3xt3r10r_l1ghts_R3SP3CT+} (séparateur suivant: 9cbeaa550141)
+[+] copie complète @ index 402: shellmates{gr4nd_th3ft_4ut0_thr0ugh_th3_3xt3r10r_l1ghts_R3SP3CT+} (séparateur suivant: 9cbeaa550141)
+FLAG: shellmates{gr4nd_th3ft_4ut0_thr0ugh_th3_3xt3r10r_l1ghts_R3SP3CT+}

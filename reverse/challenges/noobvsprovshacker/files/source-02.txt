@@ -1,0 +1,5 @@
+Minecraft version : 26.3
+DataVersion       : 5023
+LevelName         : The Challenge
+Spawn             : 0, -11, 0
+Generator         : flat desert

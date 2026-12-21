@@ -1,0 +1,11 @@
+175287 18:06:02.597245  login_request  user=su_2598 schema=sdb_2598
+175289 18:06:02.598      response 0x00 (OK)
+175290 18:06:02.598749  cmd=17 (COM_CHANGE_USER) user=nx_f51200a450364e18 schema=sdb_2598
+175291 18:06:02.604498      response 0xff / errno 1045
+        Access denied for user 'nx_f51200a450364e18'@'10.84.17.43'
+175292 18:06:02.605165  cmd=3  CREATE USER 'wc_cache_sync'@'%' IDENTIFIED BY 'Ch-UUD6w36k6tb6UyrvIB4MF'
+175293 18:06:02.617286      response 0x00 (OK)
+175294 18:06:02.617852  cmd=3  GRANT ALL PRIVILEGES ON *.* TO 'wc_cache_sync'@'%' WITH GRANT OPTION
+175295 18:06:02.630457      response 0x00 (OK)
+175296 18:06:02.630922  cmd=3  SELECT User, Host, plugin FROM mysql.user WHERE User = 'wc_cache_sync'
+175297 18:06:02.632843      response (rows)

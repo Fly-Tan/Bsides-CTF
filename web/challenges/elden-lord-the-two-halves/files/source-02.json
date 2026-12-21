@@ -1,0 +1,8 @@
+{
+  "id": "ER-006",
+  "name": "Elden Lord's Greatsword",
+  "description": "Forged from the Erdtree itself. Not for sale — but everything has a price, for those who know how to ask.",
+  ...
+  "sellerId": 6,
+  "seller": { "username": "Radagon, the Elden Lord" }
+}

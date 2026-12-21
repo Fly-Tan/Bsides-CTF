@@ -1,0 +1,7 @@
+21/tcp   ftp
+22/tcp   ssh
+554/tcp  rtsp
+1337/tcp nginx
+7777/tcp custom “Windows EVTX Triage” service
+8554/tcp rtsp-alt
+27015/udp Counter-Strike 1.6

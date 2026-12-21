@@ -1,0 +1,5 @@
+POST /api/account/upgrade
+Content-Type: application/json
+Cookie: session=...
+
+{"plan":"premium"}

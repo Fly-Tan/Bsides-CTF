@@ -1,0 +1,15 @@
+BasicVehicleContainerLowFrequency ::= SEQUENCE {
+    vehicleRole      VehicleRole,
+    exteriorLights   ExteriorLights,
+    pathHistory      PathHistory
+}
+ExteriorLights ::= BIT STRING {
+    lowBeamHeadlightsOn      (0),
+    highBeamHeadlightsOn     (1),
+    leftTurnSignalOn         (2),
+    rightTurnSignalOn        (3),
+    daytimeRunningLightsOn   (4),
+    reverseLightOn           (5),
+    fogLightOn               (6),
+    parkingLightsOn          (7)
+} (SIZE(8))

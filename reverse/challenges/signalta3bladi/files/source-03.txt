@@ -1,0 +1,4 @@
+BSides Algiers final — ESI Oued Smar
+...
+- slides Coach: check slide 14
+- demo token -> sleepwell sends it on Wasla, NOT sms

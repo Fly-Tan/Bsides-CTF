@@ -1,0 +1,8 @@
+Chained Wordle
+Three parts. One guess per part. A wrong guess ends the game.
+Part 1 (7 characters): Correct.
+Part 2 (4 characters): Correct.
+Part 3 (7 characters): Correct.
+
+All three parts correct!
+shellmates{3x3cut3_th3n_d3crypt}

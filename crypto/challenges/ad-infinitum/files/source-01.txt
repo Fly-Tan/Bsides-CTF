@@ -1,0 +1,4 @@
+a0 = floor(x)
+x1 = 1 / (x - a0)
+a1 = floor(x1)
+...

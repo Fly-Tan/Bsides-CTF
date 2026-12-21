@@ -1,0 +1,4 @@
+gfx/dust2pro/logo.bmp             8502 bytes
+sound/dust2pro/welcome.wav       82731 bytes
+sound/dust2pro/round_start.wav   10517 bytes
+sound/dust2pro/round_end.wav     15476 bytes

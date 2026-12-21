@@ -1,0 +1,5 @@
+$ cd challenges/crypto/ad-infinitum
+$ python3 solve.py /tmp/opencode/agents/agent_d/adinf/output.txt
+k = 566390
+flag = shellmates{n0th1ng_n3w_und3r_th3_sun}
+(0.46s)

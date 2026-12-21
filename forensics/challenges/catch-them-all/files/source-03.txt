@@ -1,0 +1,4 @@
+$ tshark -r capture.pcap -Y 'modbus.func_code == 16' \
+    -T fields -e frame.number -e frame.time_relative \
+    -e ip.src -e modbus.reference_num -e modbus.word_cnt \
+    -e modbus.regval_uint16

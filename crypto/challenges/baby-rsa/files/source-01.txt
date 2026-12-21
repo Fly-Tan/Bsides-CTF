@@ -1,0 +1,5 @@
+$ unzip -l dist.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+      513  2026-12-14 12:16   chall.py
+      637  2026-12-14 12:19   output.txt

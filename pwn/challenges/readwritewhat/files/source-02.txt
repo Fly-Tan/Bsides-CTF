@@ -1,0 +1,5 @@
+$ strings -t x chall | grep -i flag
+2014 flag
+
+$ readelf -S chall | grep rodata
+[18] .rodata  PROGBITS  0000000000002000 ...

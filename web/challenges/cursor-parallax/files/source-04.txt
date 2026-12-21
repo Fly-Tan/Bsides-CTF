@@ -1,0 +1,8 @@
+[*] start prefix: shellmates{
+    x=316 y=142 -> index 19 -> 't'
+    x=460 y=142 -> index 7  -> 'h'
+    x=196 y=142 -> index 29 -> '3'
+    x=112 y=142 -> index 36 -> '_'
+    ...
+    x=100 y=142 -> index 37 -> '}'
+[+] FLAG: shellmates{th3_curs0r_kn0ws_th3_w4y}

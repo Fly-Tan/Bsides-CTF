@@ -1,0 +1,5 @@
+401308: lea    rax,[rbp-0x30]
+40130c: mov    edx,0x200
+401311: mov    rsi,rax
+401314: mov    edi,0x0
+401319: call   read@plt

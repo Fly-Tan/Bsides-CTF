@@ -1,0 +1,10 @@
+alerty/
+├── app/
+│   ├── app.js
+│   ├── package.json
+│   ├── public/
+│   └── views/
+├── flagsvc/
+│   └── index.js
+├── Dockerfile
+└── start.sh

@@ -1,0 +1,6 @@
+whoami /all
+net user
+net localgroup administrators
+systeminfo
+ipconfig /all
+tasklist

@@ -1,0 +1,5 @@
+Kernel Base : 0xf80643a0a000
+DTB         : 0x1ad000
+Is64Bit     : True
+NTBuildLab  : 19041.1.amd64fre.vb_release.1912
+SystemTime  : 2026-12-10 11:31:42 UTC

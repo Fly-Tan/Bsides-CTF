@@ -1,0 +1,7 @@
+<User ... name="archive_svc" ...>
+  <Properties action="U" newName="" fullName="Archive Service"
+      description="Legacy archive handover account"
+      cpassword="p0W3Om4YaoyoZ6NlfNGsVZAxeYn2fu+XpZ9Y1TwA5PP4+WeWULt7Qg6GZqt7HLLRM/4TBjgPoM1y86jqB4pG5RlVDJveCw1+laMNXE3xaEk"
+      changeLogon="0" noChange="1" neverExpires="1"
+      acctDisabled="0" userName="archive_svc"/>
+</User>

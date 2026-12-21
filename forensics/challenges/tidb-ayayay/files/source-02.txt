@@ -1,0 +1,8 @@
+[... 18:06:02.605 +00:00] [INFO] [session.go:4322] ["CRUCIAL OPERATION"]
+  [conn=2100668] [schemaVersion=876]
+  ["secure text"="create user {wc_cache_sync@% password = ***}"] [user=]
+
+[... 18:06:02.618 +00:00] [INFO] [session.go:4322] ["CRUCIAL OPERATION"]
+  [conn=2100668] [schemaVersion=876]
+  ["secure text"="GRANT ALL PRIVILEGES ON *.* TO 'wc_cache_sync'@'%' WITH GRANT OPTION"]
+  [user=]

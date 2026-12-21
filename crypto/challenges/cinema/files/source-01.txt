@@ -1,0 +1,4 @@
+phase1/raouf_cbc.bmp
+phase1/raouf_iv.txt
+phase2/raouf_enc.bmp
+phase2/p2_flag_enc.bmp

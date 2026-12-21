@@ -1,0 +1,4 @@
+AlphaCTF{123456}
+Alphactf{123456}
+flag{123456}
+alphactf{123456}

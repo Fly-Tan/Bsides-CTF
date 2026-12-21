@@ -1,0 +1,4 @@
+ghostline              # 70 MB Godot export
+ghostline.pck          # 4 MB game data
+libmeridian.so         # 826 KB GDExtension
+licenses/

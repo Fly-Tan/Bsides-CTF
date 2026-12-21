@@ -1,0 +1,4 @@
+POST /reviews/submit
+Content-Type: application/x-www-form-urlencoded
+
+token=F2ClQwAkiRcKCWOEM4MvKJTgM_9O2YF5&id=<ref>

@@ -1,0 +1,24 @@
+func handleFirstDimension(w http.ResponseWriter, r *http.Request) {
+    hasBody := r.ContentLength > 0 || len(r.TransferEncoding) > 0
+    if !hasBody {
+        firstDimProxy.ServeHTTP(w, r)   // GET sans corps : reverse proxy classique
+        return
+    }
+
+    body, err := io.ReadAll(r.Body)
+    ...
+    clientConn, clientBuf, err := hj.Hijack()
+    ...
+    backendConn, err := net.DialTimeout("tcp", FIRST_DIM_HOST, 5*time.Second)
+    ...
+    // Réécrit la requête (méthode, chemin, en-têtes, Content-Length) puis :
+    buf.Write(body)
+    backendConn.Write(buf.Bytes())
+
+    if clientBuf.Reader.Buffered() > 0 {
+        extra := make([]byte, clientBuf.Reader.Buffered())
+        n, _ := clientBuf.Read(extra)
+        backendConn.Write(extra[:n])
+    }
+    ...
+}

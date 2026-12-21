@@ -1,0 +1,7 @@
+"#{puts STDIN.read.strip*2; exit}\
+";
+x=1;1//1/x; q='''xy'; r="
+console.log(require('fs').readFileSync(0,'utf8').trim().toUpperCase()); /*
+#*/
+1//;''' ; import sys; print(sys.stdin.read().strip()[::-1])
+1//1#"; echo 16; exit # /
