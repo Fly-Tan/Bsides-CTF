@@ -9,9 +9,9 @@ Heap overflow: overflow the bio allocation into the neighbouring chunk to set ad
 ## Run
 
 ```bash
-cd .. && docker compose up -d --build babyheap
+docker compose up -d --build
 ```
 
 Then connect to `localhost:12003` (`nc localhost 12003` for TCP, or a browser
-for the web app). The instance uses a placeholder flag — see the top-level
+for the web app). The instance uses a placeholder flag — see the root
 `README.md` for how to inject your own.

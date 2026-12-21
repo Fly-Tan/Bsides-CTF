@@ -12,3 +12,8 @@ chall
 
 # Local replica flags are fake placeholders and are safe to commit
 !**/local-instance/flag.txt
+
+# Faithful pwn replicas ship the exact challenge binaries. They are needed to
+# build the instances and are not secrets (the source is alongside them).
+!**/local-instance/chall
+!**/local-instance/faithful/chall

@@ -9,9 +9,9 @@ glibc 2.23 heap: fastbin dup + off-by-one to forge a chunk over passport; set cl
 ## Run
 
 ```bash
-cd .. && docker compose up -d --build fauxpassport
+docker compose up -d --build
 ```
 
 Then connect to `localhost:11405` (`nc localhost 11405` for TCP, or a browser
-for the web app). The instance uses a placeholder flag — see the top-level
+for the web app). The instance uses a placeholder flag — see the root
 `README.md` for how to inject your own.

@@ -9,9 +9,9 @@ RSA with e=17; server leaks mixed 32-bit chunks of p/q/dp/dq and asks for p and 
 ## Run
 
 ```bash
-cd .. && docker compose up -d --build gauloises
+docker compose up -d --build
 ```
 
 Then connect to `localhost:1732` (`nc localhost 1732` for TCP, or a browser
-for the web app). The instance uses a placeholder flag — see the top-level
+for the web app). The instance uses a placeholder flag — see the root
 `README.md` for how to inject your own.

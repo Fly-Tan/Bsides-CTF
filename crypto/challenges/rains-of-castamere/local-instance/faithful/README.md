@@ -9,9 +9,9 @@ Lattice: 5 hints give middle bits of a secret vector; recover it and AES-decrypt
 ## Run
 
 ```bash
-cd .. && docker compose up -d --build castamere
+docker compose up -d --build
 ```
 
 Then connect to `localhost:6767` (`nc localhost 6767` for TCP, or a browser
-for the web app). The instance uses a placeholder flag — see the top-level
+for the web app). The instance uses a placeholder flag — see the root
 `README.md` for how to inject your own.

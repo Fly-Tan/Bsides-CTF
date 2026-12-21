@@ -9,9 +9,9 @@ Jinja2 SSTI through POST /decree; ward list blocks {{ }} etc. Local SSTI works (
 ## Run
 
 ```bash
-cd .. && docker compose up -d --build elden-lord-messmer
+docker compose up -d --build
 ```
 
 Then connect to `localhost:7000` (`nc localhost 7000` for TCP, or a browser
-for the web app). The instance uses a placeholder flag — see the top-level
+for the web app). The instance uses a placeholder flag — see the root
 `README.md` for how to inject your own.

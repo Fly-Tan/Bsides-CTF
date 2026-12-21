@@ -9,9 +9,9 @@ Overflow name[32] and overwrite the return address with win() at 0x4011f6 (use r
 ## Run
 
 ```bash
-cd .. && docker compose up -d --build babyret2win
+docker compose up -d --build
 ```
 
 Then connect to `localhost:12004` (`nc localhost 12004` for TCP, or a browser
-for the web app). The instance uses a placeholder flag — see the top-level
+for the web app). The instance uses a placeholder flag — see the root
 `README.md` for how to inject your own.
