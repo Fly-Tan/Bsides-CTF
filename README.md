@@ -54,7 +54,8 @@ A repeatable process is in [WORKFLOW.md](WORKFLOW.md).
 │       ├── trickytricks/
 │       ├── edge-echo/
 │       ├── theescape/
-│       └── space-miner/
+│       ├── space-miner/
+│       └── tetris/
 ├── ml/
 │   └── challenges/
 │       └── patchwork/
@@ -105,6 +106,7 @@ Every challenge folder contains:
 | 21 | Reverse | [Space Miner](reverse/challenges/space-miner/) | — | Solved | `shellmates{m1n3_1000_1s_just_4_sugg3st10n}` |
 | 22 | ML / Privacy | [Patchwork](ml/challenges/patchwork/) | — | Solved | `shellmates{gr4d13nts_n3v3r_f0rg3t}` |
 | 23 | Network | [Dead Air](network/challenges/dead-air/) | — | **Unsolved** (analyzed) | — |
+| 24 | Reverse | [tetris](reverse/challenges/tetris/) | 250 | In progress | — |
 
 For unsolved challenges we still commit every source file we have:
 
