@@ -15,3 +15,5 @@ The README inside the AppImage says:
 The program is a tiny "video recorder" with three cameras, a rewind key, and an infrared light. If the six actions are in the right order, it decrypts a photo. The flag is written on that photo.
 
 > This description is quoted from the original challenge. The full solution is in [WRITEUP.md](WRITEUP.md).
+
+> Reference: https://marouanemess.github.io/ctf-writeups/categories/rev.html

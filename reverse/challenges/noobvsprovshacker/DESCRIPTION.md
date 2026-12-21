@@ -20,3 +20,5 @@ A Minecraft 26.3 world with a redstone circuit. Show off your redstone skills, r
 
 - Writeup: https://marouanemess.github.io/ctf-writeups/writeups/noobvsprovshacker.html
 - Index: https://marouanemess.github.io/ctf-writeups/index.html#writeups
+
+> Reference: https://marouanemess.github.io/ctf-writeups/categories/rev.html

@@ -11,3 +11,5 @@
 Points: 500
 
 > This description is quoted from the original challenge. The full solution is in [WRITEUP.md](WRITEUP.md).
+
+> Reference: https://marouanemess.github.io/ctf-writeups/categories/rev.html

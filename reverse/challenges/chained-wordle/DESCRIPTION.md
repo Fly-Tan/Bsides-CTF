@@ -20,3 +20,5 @@ We are given a single stripped x86-64 ELF binary: chainedwordle (31 KB). When ru
 
 - Writeup: https://marouanemess.github.io/ctf-writeups/writeups/chained-wordle.html
 - Index: https://marouanemess.github.io/ctf-writeups/index.html#writeups
+
+> Reference: https://marouanemess.github.io/ctf-writeups/categories/rev.html

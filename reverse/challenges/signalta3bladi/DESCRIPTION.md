@@ -20,3 +20,5 @@ We are handed signalta3bladi-phone.zip (29 MB), a filesystem dump of t4k1's Andr
 
 - Writeup: https://marouanemess.github.io/ctf-writeups/writeups/signalta3bladi.html
 - Index: https://marouanemess.github.io/ctf-writeups/index.html#writeups
+
+> Reference: https://marouanemess.github.io/ctf-writeups/categories/rev.html

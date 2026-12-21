@@ -20,3 +20,5 @@ A four-byte postmark XOR key and a fixed permutation over 4-byte groups. Inverti
 
 - Writeup: https://marouanemess.github.io/ctf-writeups/writeups/dead-letter.html
 - Index: https://marouanemess.github.io/ctf-writeups/index.html#writeups
+
+> Reference: https://marouanemess.github.io/ctf-writeups/categories/rev.html

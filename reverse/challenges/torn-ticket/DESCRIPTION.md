@@ -20,3 +20,5 @@ A core dump's return addresses reconstruct the lost 200-bit input, one branch ta
 
 - Writeup: https://marouanemess.github.io/ctf-writeups/writeups/torn-ticket.html
 - Index: https://marouanemess.github.io/ctf-writeups/index.html#writeups
+
+> Reference: https://marouanemess.github.io/ctf-writeups/categories/rev.html

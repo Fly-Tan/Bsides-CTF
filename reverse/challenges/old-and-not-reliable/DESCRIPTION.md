@@ -20,3 +20,5 @@ We're given old-not-reliable.tar.xz (about 20 MB), containing the filesystem of 
 
 - Writeup: https://marouanemess.github.io/ctf-writeups/writeups/old-and-not-reliable.html
 - Index: https://marouanemess.github.io/ctf-writeups/index.html#writeups
+
+> Reference: https://marouanemess.github.io/ctf-writeups/categories/rev.html

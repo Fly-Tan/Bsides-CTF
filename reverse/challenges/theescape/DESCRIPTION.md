@@ -17,3 +17,5 @@ the source.
 ## Solution
 
 Solved — see [WRITEUP.md](WRITEUP.md).
+
+> Reference: https://marouanemess.github.io/ctf-writeups/categories/rev.html

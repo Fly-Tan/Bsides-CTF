@@ -14,3 +14,5 @@ API directly and claim the flag for "mining 1000" — without ever playing.
 ## Solution
 
 Solved — see [WRITEUP.md](WRITEUP.md).
+
+> Reference: https://marouanemess.github.io/ctf-writeups/categories/rev.html

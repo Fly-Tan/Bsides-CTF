@@ -42,3 +42,5 @@ flag=...
 ```
 
 > The full reverse-engineering analysis and solve are in [WRITEUP.md](WRITEUP.md).
+
+> Reference: https://marouanemess.github.io/ctf-writeups/categories/rev.html
