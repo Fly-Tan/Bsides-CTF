@@ -1,0 +1,5 @@
+services:
+  fauxpassport:
+    build: .
+    ports:
+      - "11405:11405"

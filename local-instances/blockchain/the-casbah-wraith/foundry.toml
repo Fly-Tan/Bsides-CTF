@@ -1,0 +1,8 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+# The overlapping recursive storage struct copy bug is present through 0.8.38
+# and fixed in 0.8.39, so pin the vulnerable compiler.
+solc = "0.8.38"
+optimizer = false

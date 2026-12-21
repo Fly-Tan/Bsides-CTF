@@ -1,0 +1,5 @@
+services:
+  four-of-a-kind:
+    build: .
+    ports:
+      - "11337:11337"

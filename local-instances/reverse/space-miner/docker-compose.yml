@@ -1,0 +1,5 @@
+services:
+  space-miner-api:
+    build: .
+    ports:
+      - "11500:11500"

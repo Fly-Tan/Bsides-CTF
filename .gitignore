@@ -9,3 +9,6 @@ chall
 
 # Except challenge-provided fake flags used for local testing
 !crypto/challenges/gauloises/files/flag.txt
+
+# Local replica flags are fake placeholders and are safe to commit
+!local-instances/**/flag.txt

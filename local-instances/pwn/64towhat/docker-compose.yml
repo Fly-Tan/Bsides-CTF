@@ -1,0 +1,5 @@
+services:
+  sixtytowhat:
+    build: .
+    ports:
+      - "11443:11443"

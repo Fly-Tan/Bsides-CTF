@@ -1,0 +1,1 @@
+shellmates{local_test_gauloises_flag}

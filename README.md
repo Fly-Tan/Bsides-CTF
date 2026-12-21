@@ -13,6 +13,11 @@ Each writeup explains:
 
 A repeatable process is in [WORKFLOW.md](WORKFLOW.md).
 
+Provider-hosted services (live websites, TCP services, blockchain RPC) have
+been re-created as runnable local replicas in
+[LOCAL_INSTANCES.md](LOCAL_INSTANCES.md), so the solutions can be tested
+without the original challenge provider.
+
 ---
 
 ## Folder structure

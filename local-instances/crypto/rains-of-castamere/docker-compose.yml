@@ -1,0 +1,5 @@
+services:
+  rains:
+    build: .
+    ports:
+      - "11338:11338"

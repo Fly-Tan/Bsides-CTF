@@ -1,0 +1,5 @@
+services:
+  gauloises:
+    build: .
+    ports:
+      - "11104:11104"
