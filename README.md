@@ -15,8 +15,9 @@ A repeatable process is in [WORKFLOW.md](WORKFLOW.md).
 
 ### Reference writeups (external)
 
+- **All writeups (general index):** https://marouanemess.github.io/ctf-writeups/index.html#writeups
 - **Reverse Engineering:** https://marouanemess.github.io/ctf-writeups/categories/rev.html
-- All categories, events and the full index: [REFERENCES.md](REFERENCES.md)
+- More category and event pages: [REFERENCES.md](REFERENCES.md)
 
 Want to run the challenges again? Each challenge that originally needed a live
 service has a `local-instance/` folder **inside its own challenge folder**, so
