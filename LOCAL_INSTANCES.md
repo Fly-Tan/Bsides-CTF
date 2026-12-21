@@ -17,6 +17,19 @@ again in the future without the provider.
 | [64ToWhat](pwn/challenges/64towhat/local-instance/) | TLS TCP service | compiled `main.c` + socat | 11443 |
 | [FauxPassport](pwn/challenges/fauxpassport/local-instance/) | TCP service | compiled `main.c` + socat | 11405 |
 | [Elden Lord: Messmer](web/challenges/elden-lord-messmer/local-instance/) | Website | Provided source + Docker | 7000 |
+| [BabyBof](pwn/challenges/babybof/local-instance/) | TCP service (pwn) | `main.c` + socat | 12002 |
+| [BabyHeap](pwn/challenges/babyheap/local-instance/) | TCP service (pwn) | `main.c` + socat | 12003 |
+| [BabyRet2Win](pwn/challenges/babyret2win/local-instance/) | TCP service (pwn) | `main.c` + socat | 12004 |
+
+
+## Two variants in some folders
+
+Some challenges have both a tested replica and a `faithful/` subfolder. The
+`faithful/` copy uses the exact base images, build flags and (for
+FauxPassport) the bundled glibc loader shipped with the original challenge.
+Both are kept so you can compare behaviour; each has its own `README.md`.
+The ports listed above are the ones used by the top-level `local-instance/`
+replica and its `local_solve.py` script.
 
 Every replica uses a **fake local flag**. No real credentials or real flags
 are committed.

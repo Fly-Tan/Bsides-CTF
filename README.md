@@ -13,15 +13,11 @@ Each writeup explains:
 
 A repeatable process is in [WORKFLOW.md](WORKFLOW.md).
 
-Want to run the challenges again? Two collections recreate the challenges that
-originally needed a live service, so you can test your exploits offline:
-
-- [`live-instances/`](live-instances/) — faithful Docker replicas (using the
-  exact binaries shipped with each challenge) for all 8 network/web services,
-  each with a placeholder flag you can swap out. Verified end-to-end.
-- [`LOCAL_INSTANCES.md`](LOCAL_INSTANCES.md) / `local-instances/` — an additional
-  set covering provider-hosted services (websites, TCP services, blockchain
-  RPC) with ready-to-run local solvers.
+Want to run the challenges again? Each challenge that originally needed a live
+service has a `local-instance/` folder **inside its own challenge folder**, so
+every recreated instance stays with the challenge it belongs to. See
+[`LOCAL_INSTANCES.md`](LOCAL_INSTANCES.md) for the full list and usage notes.
+Every replica uses a placeholder flag you can swap out.
 
 ---
 
@@ -31,10 +27,12 @@ originally needed a live service, so you can test your exploits offline:
 .
 ├── README.md                  # this file
 ├── WORKFLOW.md                # general "how to solve any CTF" guide
-├── live-instances/            # faithful, verified local copies of live services
-│   └── docker-compose.yml     #   docker compose up -d --build
-├── local-instances/           # additional provider-service replicas + solvers
-│   └── (see LOCAL_INSTANCES.md)
+├── <category>/challenges/<challenge>/
+│   ├── local-instance/        # recreated live service (where applicable)
+│   ├── files/                 # files provided by the challenge
+│   ├── solution/              # scripts written during the solve
+│   ├── DESCRIPTION.md
+│   └── WRITEUP.md
 ├── forensics/
 │   └── challenges/
 │       └── anonymous-launch/
